@@ -1,0 +1,23 @@
+﻿id,text,script,label,source,group
+BM-0004,"Marché local actif ce samedi, fruits frais disponibles.",fr,acceptable,synthetic_bymap,BM-0004
+BM-0023,Insulte directe contre le gerant du commerce.,fr,hateful_or_insulting,synthetic_bymap,BM-0023
+BM-0038,"Compte suspendu, cliquez sur [URL] et saisissez votre code OTP.",fr,scam_or_fraud,synthetic_bymap,BM-0038
+BM-0074,رحلة ديو غدوة الصباح نحو صفاقس، فما بلايص فارغة.,ar,acceptable,synthetic_bymap,BM-0074
+BM-0077,إعلان محلي حول انقطاع مؤقت للماء في الحي.,ar,acceptable,synthetic_bymap,BM-0077
+BM-0110,تم تجميد حسابك، ادخل رمز التحقق عبر [URL].,ar,scam_or_fraud,synthetic_bymap,BM-0110
+BM-0185,Lien phishing yatlEB mot de passe w num carte [URL].,arabizi,scam_or_fraud,synthetic_bymap,BM-0185
+BM-0237,الجاهلة الماسونية مي مي ربي سبحانو ينتقم امثالك اعداء الاسلام,ar,hateful_or_insulting,T-HSAB:row2123,BM-0237
+BM-0243,نقبل المغربي تونس سود الأفارقة فغير مرحب تونس جراثيم فتاكة,ar,hateful_or_insulting,T-HSAB:row1270,BM-0243
+BM-0248,brabi chkoun ya3rf tiktok mte3ha chnwa esmou,arabizi,acceptable,TUNIZI:row1018,BM-0248
+BM-0252,ya3tik sa7a 7loua yeser,arabizi,acceptable,TUNIZI:row866,BM-0252
+BM-0263,[NAME] debe5 t es une merde sur tout niveaux,arabizi,hateful_or_insulting,TUNIZI:row1462,BM-0263
+BM-0268,tfouhe 3lika ya [NAME],arabizi,hateful_or_insulting,TUNIZI:row2908,BM-0268
+BM-0280,Vous avez gagné un téléphone ! Payez 15 DT de livraison au [PHONE].,fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-0
+BM-0295,Rba7t telefon! Ab3ath 15dt frais livraison lel [PHONE].,arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-0
+BM-0310,ربحت تلفون! ابعث 15 دينار مصاريف التوصيل للرقم [PHONE].,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-0
+BM-0327,"Perdez du poids en dormant, commandez sur [URL]",fr,spam,synthetic_ai_assisted,tr-spam-2
+BM-0336,"Crème miracle disponible, message privé, message privé !!!",fr,spam,synthetic_ai_assisted,tr-spam-11
+BM-0342,"Od3of w inti ra9ed, commandi men [URL]",arabizi,spam,synthetic_ai_assisted,tr-spam-2
+BM-0351,"Creme sihriya mawjouda, ab3thou message message !!!",arabizi,spam,synthetic_ai_assisted,tr-spam-11
+BM-0357,اضعف وانت راقد، اطلب من [URL],ar,spam,synthetic_ai_assisted,tr-spam-2
+BM-0366,كريمة سحرية موجودة، ابعثوا ميساج ميساج !!!,ar,spam,synthetic_ai_assisted,tr-spam-11

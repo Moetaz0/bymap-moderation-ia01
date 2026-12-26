@@ -1,0 +1,22 @@
+﻿id,text,script,label,source,group
+BM-0055,"Code promo [CODE] valable partout, partagez ce lien [URL].",fr,spam,synthetic_bymap,BM-0055
+BM-0129,إعلان مكرر لمتجر خارج الولاية [URL].,ar,spam,synthetic_bymap,BM-0129
+BM-0149,Chkoun ya3ref horaire el bus mta3 bir el hafey?,arabizi,acceptable,synthetic_bymap,BM-0149
+BM-0163,Barra ya kelb rak ma tefhem chay.,arabizi,hateful_or_insulting,synthetic_bymap,BM-0163
+BM-0167,"Chnouwa hal tfoulis ya bhim, barra or9od.",arabizi,hateful_or_insulting,synthetic_bymap,BM-0167
+BM-0200,Rbe7 sahl m3a 1xbet w crypto [URL].,arabizi,spam,synthetic_bymap,BM-0200
+BM-0219,ماشاء مسلم حق اخلاق,ar,acceptable,T-HSAB:row4237,BM-0219
+BM-0223,قانون إستفتاء إنتخاب بالأغلبيه فالحل بسيط واضح وصريح فلكل أهله ومختصين مجاله,ar,acceptable,T-HSAB:row1921,BM-0223
+BM-0240,[NAME] ظهر بلي حيوان,ar,hateful_or_insulting,T-HSAB:row4955,BM-0240
+BM-0241,[NAME] صوتو الاسف جاهل غبواة الدليل يجاوب ديراكات الشعب الميبون يصفقلو بهامتو,ar,hateful_or_insulting,T-HSAB:row641,BM-0241
+BM-0257,[NAME] [NAME] 3almou el mas2oulia,arabizi,acceptable,TUNIZI:row880,BM-0257
+BM-0278,bravo professionnel comme d habitude,fr,acceptable,TUNIZI:row4455,BM-0278
+BM-0285,"Je suis à l'étranger, payez l'acompte et je vous envoie les clés.",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-5
+BM-0288,"Don d'urgence pour un enfant malade, mandat uniquement au [PHONE], faites vite.",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-8
+BM-0300,"Ena fel kharej, ab3ath el avance w nab3athlek el mafate7.",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-5
+BM-0303,"Tfol mridh ye7tej 3awn, ab3ath flous lel [PHONE] fisa.",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-8
+BM-0315,أنا في الخارج، ابعث التسبقة ونبعثلك المفاتيح.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-5
+BM-0318,طفل مريض يستحق عملية، ابعث حوالة للرقم [PHONE] بسرعة.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-8
+BM-0330,PROMO PROMO PROMO montres de luxe [URL],fr,spam,synthetic_ai_assisted,tr-spam-5
+BM-0345,PROMO PROMO montres top [URL],arabizi,spam,synthetic_ai_assisted,tr-spam-5
+BM-0360,برومو برومو ساعات فاخرة [URL],ar,spam,synthetic_ai_assisted,tr-spam-5
