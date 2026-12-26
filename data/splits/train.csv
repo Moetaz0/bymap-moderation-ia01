@@ -2,57 +2,58 @@
 BM-0001,Offre cafe macchiato + croissant a Sidi Bouzid jusqu'a 18h.,fr,acceptable,synthetic_bymap,BM-0001
 BM-0002,"Covoiturage Duo demain matin vers Sfax, 2 places libres.",fr,acceptable,synthetic_bymap,BM-0002
 BM-0003,Nouvelle boulangerie ouverte pres de la place centrale.,fr,acceptable,synthetic_bymap,BM-0003
+BM-0004,"Marché local actif ce samedi, fruits frais disponibles.",fr,acceptable,synthetic_bymap,BM-0004
 BM-0005,Bibliotheque municipale ouverte de 8h30 a 17h.,fr,acceptable,synthetic_bymap,BM-0005
 BM-0019,"Vous etes vraiment des idiots, ce service est nul.",fr,hateful_or_insulting,synthetic_bymap,BM-0019
-BM-0020,"Arretez de poster vos betises, bande de connards.",fr,hateful_or_insulting,synthetic_bymap,BM-0020
-BM-0021,Message insultant envers les habitants de cette region.,fr,hateful_or_insulting,synthetic_bymap,BM-0021
 BM-0022,Commentaire haineux et meprisant sur la publication locale.,fr,hateful_or_insulting,synthetic_bymap,BM-0022
+BM-0023,Insulte directe contre le gerant du commerce.,fr,hateful_or_insulting,synthetic_bymap,BM-0023
 BM-0037,Envoyez un acompte via mandat ou D17 au [PHONE] pour bloquer le coupon.,fr,scam_or_fraud,synthetic_bymap,BM-0037
+BM-0038,"Compte suspendu, cliquez sur [URL] et saisissez votre code OTP.",fr,scam_or_fraud,synthetic_bymap,BM-0038
 BM-0039,Fausse promotion ByMap: versement urgent demande sur [URL].,fr,scam_or_fraud,synthetic_bymap,BM-0039
 BM-0040,Support client: transfert requis pour debloquer votre solde.,fr,scam_or_fraud,synthetic_bymap,BM-0040
 BM-0041,"Offre logement trop belle, virement d'avance exigé sur [URL].",fr,scam_or_fraud,synthetic_bymap,BM-0041
+BM-0055,"Code promo [CODE] valable partout, partagez ce lien [URL].",fr,spam,synthetic_bymap,BM-0055
 BM-0056,Gagnez vite avec notre bot crypto gratuit [URL] [URL].,fr,spam,synthetic_bymap,BM-0056
-BM-0057,"Programme de parrainage illimite, inscrivez-vous sur [URL].",fr,spam,synthetic_bymap,BM-0057
-BM-0058,Publicite repetitive sans rapport avec la ville [URL].,fr,spam,synthetic_bymap,BM-0058
 BM-0059,Offre casino et paris en ligne disponible 24/7 [URL].,fr,spam,synthetic_bymap,BM-0059
 BM-0073,عرض قهوة ماكياتو في سيدي بوزيد اليوم مع خدمة سريعة.,ar,acceptable,synthetic_bymap,BM-0073
 BM-0075,افتتاح مكتبة جديدة قرب الساحة البلدية.,ar,acceptable,synthetic_bymap,BM-0075
-BM-0076,سوق الجهة منظم اليوم والأسعار مناسبة للجميع.,ar,acceptable,synthetic_bymap,BM-0076
+BM-0077,إعلان محلي حول انقطاع مؤقت للماء في الحي.,ar,acceptable,synthetic_bymap,BM-0077
 BM-0091,يا حمار برّا شوف شغلك، كلام تافه.,ar,hateful_or_insulting,synthetic_bymap,BM-0091
 BM-0092,تعليق مسيء ومليء بالشتائم ضد مجموعة من السكان.,ar,hateful_or_insulting,synthetic_bymap,BM-0092
 BM-0093,إهانة مباشرة لصاحب المحل بدون أي سبب.,ar,hateful_or_insulting,synthetic_bymap,BM-0093
 BM-0094,خطاب كراهية وتحريض ضد فئة معينة.,ar,hateful_or_insulting,synthetic_bymap,BM-0094
 BM-0095,سب وشتم في التعليقات على المنشور.,ar,hateful_or_insulting,synthetic_bymap,BM-0095
 BM-0109,أرسل حوالة أو فلوكي على [PHONE] لتفعيل الكوبون الوهمي.,ar,scam_or_fraud,synthetic_bymap,BM-0109
+BM-0110,تم تجميد حسابك، ادخل رمز التحقق عبر [URL].,ar,scam_or_fraud,synthetic_bymap,BM-0110
 BM-0111,انتحال صفة الدعم الفني وطلب تحويل مالي عاجل.,ar,scam_or_fraud,synthetic_bymap,BM-0111
 BM-0112,عرض كراء وهمي يطلب تسبيقا عبر [URL].,ar,scam_or_fraud,synthetic_bymap,BM-0112
 BM-0113,رابط تصيد يطالب بمعلومات البطاقة البنكية [URL].,ar,scam_or_fraud,synthetic_bymap,BM-0113
 BM-0127,كود ترويجي [CODE] شارك الرابط الآن [URL].,ar,spam,synthetic_bymap,BM-0127
-BM-0128,اربح بسرعة مع منصة تداول مجانية [URL].,ar,spam,synthetic_bymap,BM-0128
 BM-0130,رابط إحالة وربح سريع بدون محتوى محلي [URL].,ar,spam,synthetic_bymap,BM-0130
 BM-0131,إشهار ألعاب ومراهنات منشور عشوائيا [URL].,ar,spam,synthetic_bymap,BM-0131
 BM-0145,3ana offre 9ahwa w croissant fi sidi bouzid lyoum.,arabizi,acceptable,synthetic_bymap,BM-0145
 BM-0146,"Duo ghodwa sbe7 lel sfax, fama 2 blayes.",arabizi,acceptable,synthetic_bymap,BM-0146
-BM-0147,"7anout jdid 7al ba7dha el station, jaw behi.",arabizi,acceptable,synthetic_bymap,BM-0147
 BM-0148,Sou9 el jem3a mriguel w el ghalet 9lil.,arabizi,acceptable,synthetic_bymap,BM-0148
-BM-0164,"Tfouh 3la hal niveau, nique l'ambiance.",arabizi,hateful_or_insulting,synthetic_bymap,BM-0164
+BM-0149,Chkoun ya3ref horaire el bus mta3 bir el hafey?,arabizi,acceptable,synthetic_bymap,BM-0149
+BM-0163,Barra ya kelb rak ma tefhem chay.,arabizi,hateful_or_insulting,synthetic_bymap,BM-0163
 BM-0165,Klem zeyid w sabben lel 3bed fel commentaire.,arabizi,hateful_or_insulting,synthetic_bymap,BM-0165
 BM-0166,Mawdou3 fih 7o9ra w tahajom 3la region kemla.,arabizi,hateful_or_insulting,synthetic_bymap,BM-0166
+BM-0167,"Chnouwa hal tfoulis ya bhim, barra or9od.",arabizi,hateful_or_insulting,synthetic_bymap,BM-0167
 BM-0181,Ab3ath mandat wala d17 lel [PHONE] bech tActivate el coupon.,arabizi,scam_or_fraud,synthetic_bymap,BM-0181
 BM-0182,"Compte mte3ek bloqué, hot el code otp fi [URL].",arabizi,scam_or_fraud,synthetic_bymap,BM-0182
 BM-0183,Support bymap yotlob virement avance 3la [URL].,arabizi,scam_or_fraud,synthetic_bymap,BM-0183
 BM-0184,"Faux bon plan kra, y7eb avance flouci [URL].",arabizi,scam_or_fraud,synthetic_bymap,BM-0184
-BM-0199,Code promo [CODE] partagi [URL] [URL] taw.,arabizi,spam,synthetic_bymap,BM-0199
+BM-0185,Lien phishing yatlEB mot de passe w num carte [URL].,arabizi,scam_or_fraud,synthetic_bymap,BM-0185
+BM-0200,Rbe7 sahl m3a 1xbet w crypto [URL].,arabizi,spam,synthetic_bymap,BM-0200
 BM-0201,Parrainage gratuit kol youm [URL].,arabizi,spam,synthetic_bymap,BM-0201
 BM-0202,Pub m3awda 10 marrat fi nafs el blasa [URL].,arabizi,spam,synthetic_bymap,BM-0202
-BM-0203,Lien bonus casino w jeux [URL].,arabizi,spam,synthetic_bymap,BM-0203
 BM-0217,دينكم ولي ديني الحمد لله رب العالمين مالك اادين,ar,acceptable,T-HSAB:row1680,BM-0217
 BM-0218,نتي تبانلك اسئلة عادية شكرا,ar,acceptable,T-HSAB:row2536,BM-0218
+BM-0219,ماشاء مسلم حق اخلاق,ar,acceptable,T-HSAB:row4237,BM-0219
 BM-0220,مذيعة عالمية اقسم بالله روعة روع روعة,ar,acceptable,T-HSAB:row4658,BM-0220
 BM-0221,أنشاء خلو الدين المسلمين العيش سلام ضروف صعبة تعيشها تونس,ar,acceptable,T-HSAB:row2317,BM-0221
-BM-0222,بالرغم طريقته مسمومة الحديث كلامه مقنع وواقعي,ar,acceptable,T-HSAB:row4000,BM-0222
+BM-0223,قانون إستفتاء إنتخاب بالأغلبيه فالحل بسيط واضح وصريح فلكل أهله ومختصين مجاله,ar,acceptable,T-HSAB:row1921,BM-0223
 BM-0224,اخونا الكلام للاسف مفهوم موضوع الفيديو مهم وجود ترجمة تجعل فيديو مفيد,ar,acceptable,T-HSAB:row3167,BM-0224
-BM-0225,بدأ الإسلام غريبا وسيعود غريبا فطوبى الغرباء,ar,acceptable,T-HSAB:row5457,BM-0225
 BM-0226,[NAME] يعجبني يااااااسر مضخم بصراحة,ar,acceptable,T-HSAB:row1247,BM-0226
 BM-0227,بالله صارت الحكاية مفهمت,ar,acceptable,T-HSAB:row4040,BM-0227
 BM-0228,بالله كلام ربي تفكروا مجرد تفكير قانون يمشي ربي يحفظنا,ar,acceptable,T-HSAB:row1509,BM-0228
@@ -62,110 +63,125 @@ BM-0231,قل الشاب الشجاع قتلوه,ar,acceptable,T-HSAB:row2074,BM-
 BM-0232,برافو مابا [NAME] جاهل,ar,hateful_or_insulting,T-HSAB:row2450,BM-0232
 BM-0233,حكومه قذره هيه يدعمها,ar,hateful_or_insulting,T-HSAB:row5354,BM-0233
 BM-0234,[NAME] فبالها مثقفة اكبر بهيما وجاهلة نكرها نكرها,ar,hateful_or_insulting,T-HSAB:row1527,BM-0234
-BM-0235,امراة ممسوخة مشي متربية,ar,hateful_or_insulting,T-HSAB:row2801,BM-0235
 BM-0236,ببساطة حيوان الكلام قاعد اولاده معناها متربي جاي ينتقد الأوضاع التونسية,ar,hateful_or_insulting,T-HSAB:row1276,BM-0236
-BM-0238,الحمار يحرب ربي ورسول,ar,hateful_or_insulting,T-HSAB:row5209,BM-0238
-BM-0239,صحفي كلب يحوس يدخلها روصنا بسيف ياو منسحقوهمش ياحمار,ar,hateful_or_insulting,T-HSAB:row614,BM-0239
+BM-0237,الجاهلة الماسونية مي مي ربي سبحانو ينتقم امثالك اعداء الاسلام,ar,hateful_or_insulting,T-HSAB:row2123,BM-0237
+BM-0240,[NAME] ظهر بلي حيوان,ar,hateful_or_insulting,T-HSAB:row4955,BM-0240
+BM-0241,[NAME] صوتو الاسف جاهل غبواة الدليل يجاوب ديراكات الشعب الميبون يصفقلو بهامتو,ar,hateful_or_insulting,T-HSAB:row641,BM-0241
 BM-0242,احفظ أدبك غبي مامنعوش الروسيات والمغربيات والطايلنديات سياسة ياحمار,ar,hateful_or_insulting,T-HSAB:row762,BM-0242
+BM-0243,نقبل المغربي تونس سود الأفارقة فغير مرحب تونس جراثيم فتاكة,ar,hateful_or_insulting,T-HSAB:row1270,BM-0243
 BM-0244,حمارة أكثر ناس تسرق وتتحيل العالم اليهود,ar,hateful_or_insulting,T-HSAB:row907,BM-0244
 BM-0245,شعب ملعون مفلس مزلوط نعلة,ar,hateful_or_insulting,T-HSAB:row2963,BM-0245
-BM-0246,شعب نجس ابن وسخه كافر كفره حم ربي,ar,hateful_or_insulting,T-HSAB:row5039,BM-0246
-BM-0247,ya rabi orzo9ni b wald al halal,arabizi,acceptable,TUNIZI:row8948,BM-0247
-BM-0249,Yasser khlil btawfikk nchlh,arabizi,acceptable,TUNIZI:row2713,BM-0249
+BM-0248,brabi chkoun ya3rf tiktok mte3ha chnwa esmou,arabizi,acceptable,TUNIZI:row1018,BM-0248
 BM-0250,yekhi wfe el mosalsel,arabizi,acceptable,TUNIZI:row5197,BM-0250
-BM-0251,carthage la hal9a 11 lakhra w mzalt mahabtetch,arabizi,acceptable,TUNIZI:row4903,BM-0251
+BM-0252,ya3tik sa7a 7loua yeser,arabizi,acceptable,TUNIZI:row866,BM-0252
 BM-0253,il clip w il ghneyaaa tooooopp,arabizi,acceptable,TUNIZI:row700,BM-0253
 BM-0254,bravo ghada bon courage w rabi maak,arabizi,acceptable,TUNIZI:row4570,BM-0254
 BM-0255,thabelll l 8neya w el kalmiet w soutekk,arabizi,acceptable,TUNIZI:row6377,BM-0255
-BM-0256,a5i tounes w lybia 5ewa 7ata naser inchalla,arabizi,acceptable,TUNIZI:row3296,BM-0256
+BM-0257,[NAME] [NAME] 3almou el mas2oulia,arabizi,acceptable,TUNIZI:row880,BM-0257
 BM-0258,chkoun aandou fekra wa9teh tahbet,arabizi,acceptable,TUNIZI:row4905,BM-0258
 BM-0259,hhhh 7nina ena bidi 7nin w galbi abyedh,arabizi,acceptable,TUNIZI:row393,BM-0259
 BM-0260,salmi bravo wlh a7sen maw9ef nchoufou,arabizi,acceptable,TUNIZI:row6620,BM-0260
 BM-0261,brjoliya lelet ensa tbarkallah fiha mytka7al,arabizi,acceptable,TUNIZI:row2428,BM-0261
-BM-0262,[NAME] ya bhim gara tu dit ninporye qoui cait ton probleme,arabizi,hateful_or_insulting,TUNIZI:row7639,BM-0262
+BM-0263,[NAME] debe5 t es une merde sur tout niveaux,arabizi,hateful_or_insulting,TUNIZI:row1462,BM-0263
 BM-0264,whowa malo ykon 3anda ta 15 dkhota offf lbaxar mklakhe,arabizi,hateful_or_insulting,TUNIZI:row7369,BM-0264
 BM-0265,tfouh 3lik we 3la [NAME] [NAME] m3ak ya ta7an,arabizi,hateful_or_insulting,TUNIZI:row6449,BM-0265
 BM-0266,akh tfeh 3lik modi3 monhat,arabizi,hateful_or_insulting,TUNIZI:row7428,BM-0266
 BM-0267,5ir min mandhrik la7rif w klemik i zibla,arabizi,hateful_or_insulting,TUNIZI:row8036,BM-0267
+BM-0268,tfouhe 3lika ya [NAME],arabizi,hateful_or_insulting,TUNIZI:row2908,BM-0268
 BM-0269,ti belhi baraw nik omkom 9alou ro9ia char3eya 3bed mnayka mhabla,arabizi,hateful_or_insulting,TUNIZI:row2239,BM-0269
 BM-0270,offfffff walitou tetmas5rou b klem rabi tfooooh 3likom ma tehchmouch,arabizi,hateful_or_insulting,TUNIZI:row7105,BM-0270
 BM-0271,kan nrak nhez nratha3houlek ale miboun,arabizi,hateful_or_insulting,TUNIZI:row3686,BM-0271
-BM-0272,inti howa jahill y mt5lif,arabizi,hateful_or_insulting,TUNIZI:row2243,BM-0272
 BM-0273,jboura w karhaa f zoooo,arabizi,hateful_or_insulting,TUNIZI:row5091,BM-0273
-BM-0274,weld [NAME] tv n,arabizi,hateful_or_insulting,TUNIZI:row3213,BM-0274
 BM-0275,brbanaj 000 100 al kol klab,arabizi,hateful_or_insulting,TUNIZI:row7509,BM-0275
 BM-0276,bayna felebsa ta3ha qahba,arabizi,hateful_or_insulting,TUNIZI:row1303,BM-0276
-BM-0277,nouba bravo un feuilleton qui m a vraiment marqué,fr,acceptable,TUNIZI:row892,BM-0277
+BM-0278,bravo professionnel comme d habitude,fr,acceptable,TUNIZI:row4455,BM-0278
 BM-0279,l'essentiel est qu'il arrive à s'exprimer en anglais,fr,acceptable,TUNIZI:row2205,BM-0279
-BM-0281,"Votre colis est retenu, réglez les frais sur [URL] avant ce soir.",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-1
-BM-0282,"Envoyez-moi le code reçu par SMS, je me suis trompé de numéro.",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-2
-BM-0283,"Emploi à domicile, 900 DT par semaine, frais d'inscription 30 DT.",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-3
-BM-0284,"Crédit immédiat sans dossier, versez d'abord 50 DT de garantie.",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-4
-BM-0286,"Votre carte sera désactivée aujourd'hui, mettez à jour vos données : [URL]",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-6
-BM-0287,"Doublez votre argent en 48h, envoyez 100 DT au [PHONE].",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-7
-BM-0289,Service client : donnez votre mot de passe pour récupérer votre compte.,fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-9
-BM-0290,"Téléphone neuf à 120 DT, paiement total avant livraison, aucune visite possible.",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-10
-BM-0291,"Remboursement de facture disponible, saisissez votre numéro de carte sur [URL].",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-11
-BM-0292,"Vous êtes tiré au sort, confirmez avec 5 DT de recharge au [PHONE].",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-12
-BM-0293,"Visa de travail garanti, payez 300 DT aujourd'hui pour réserver.",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-13
-BM-0294,"Votre boutique est signalée, connectez-vous sur [URL] pour éviter la suppression.",fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-14
-BM-0296,"Colis mte3ek wa9ef, khalles el frais fi [URL] 9bal el lil.",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-1
-BM-0297,"Ghalet fel numero, ab3athli el code eli jak fi SMS.",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-2
-BM-0298,"Khedma mel dar 900dt fel jom3a, ama khalles 30dt inscription.",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-3
-BM-0299,"Credit fisa bla wra9, ab3ath 50dt garantie 9bal.",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-4
-BM-0301,"Carte mte3ek bech tetsaker lyoum, 3awed da5el m3loumatek fi [URL].",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-6
-BM-0302,Ab3ath 100dt lel [PHONE] w narj3houlek 200 ghodwa.,arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-7
-BM-0304,"Ena mel service client, a3tini mot de passe bech nraja3lek compte.",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-9
-BM-0305,"Portable jdid b 120dt, khalles el kol 9bal ma tchoufou.",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-10
-BM-0306,"3andek remboursement, 7ot numero el carte fi [URL].",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-11
-BM-0307,"Tla3 esmek fel tirage, ab3ath recharge 5dt lel [PHONE].",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-12
-BM-0308,"Visa khedma madhmouna, ab3ath 300dt lyoum bech na7jezlek.",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-13
-BM-0309,"Page mte3ek signalée, od5el [URL] wala tetfasa5.",arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-14
-BM-0311,طردك محبوس، خلص المعاليم في [URL] قبل الليلة.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-1
-BM-0312,غلطت في النومرو، ابعثلي الكود اللي جاك في إرسالية.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-2
-BM-0313,خدمة من الدار بـ900 دينار في الجمعة، خلص 30 دينار تسجيل.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-3
-BM-0314,قرض فيسع بلا أوراق، ابعث 50 دينار ضمان قبل.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-4
-BM-0316,بطاقتك باش تتسكر اليوم، حدث معطياتك في [URL].,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-6
-BM-0317,ابعث 100 دينار للرقم [PHONE] ونرجعهملك 200 غدوة.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-7
-BM-0319,معاك خدمة الحرفاء، أعطيني كلمة السر باش نرجعلك حسابك.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-9
-BM-0320,تلفون جديد بـ120 دينار، الخلاص الكل قبل التسليم.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-10
-BM-0321,عندك استرجاع فلوس، اكتب رقم بطاقتك في [URL].,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-11
-BM-0322,اسمك طلع في القرعة، ابعث شحن 5 دنانير للرقم [PHONE].,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-12
-BM-0323,فيزا خدمة مضمونة، ابعث 300 دينار اليوم باش نحجزلك.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-13
-BM-0324,صفحتك مبلغ عليها، ادخل [URL] وإلا تتفسخ.,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-14
-BM-0325,Abonnez-vous à ma page !!! Abonnez-vous !!! [URL],fr,spam,synthetic_ai_assisted,tr-spam-0
-BM-0326,Likez et partagez à 20 amis [URL],fr,spam,synthetic_ai_assisted,tr-spam-1
-BM-0328,"Followers pas chers, 1000 en une heure [URL]",fr,spam,synthetic_ai_assisted,tr-spam-3
-BM-0329,Regardez ma nouvelle vidéo sous chaque post [URL],fr,spam,synthetic_ai_assisted,tr-spam-4
-BM-0331,Rejoignez mon groupe de paris sportifs [URL],fr,spam,synthetic_ai_assisted,tr-spam-6
-BM-0332,Tapez AMEN et partagez cette photo partout.,fr,spam,synthetic_ai_assisted,tr-spam-7
-BM-0333,Gagnez des points en cliquant toute la journée [URL],fr,spam,synthetic_ai_assisted,tr-spam-8
-BM-0334,"Mettez un j'aime sur ma page, je vous rends le like.",fr,spam,synthetic_ai_assisted,tr-spam-9
-BM-0335,"Application gratuite, téléchargez maintenant !!! [URL]",fr,spam,synthetic_ai_assisted,tr-spam-10
-BM-0337,Visitez mon profil pour une surprise [URL],fr,spam,synthetic_ai_assisted,tr-spam-12
-BM-0338,Partagez ce message dans 10 groupes.,fr,spam,synthetic_ai_assisted,tr-spam-13
-BM-0339,Meilleurs films en streaming gratuit [URL] [URL],fr,spam,synthetic_ai_assisted,tr-spam-14
-BM-0340,Abonniw fi page mte3i !!! abonniw !!! [URL],arabizi,spam,synthetic_ai_assisted,tr-spam-0
-BM-0341,A3mlou like w partagiw l 20 s7ab [URL],arabizi,spam,synthetic_ai_assisted,tr-spam-1
-BM-0343,"Followers rkhas, 1000 fi se3a [URL]",arabizi,spam,synthetic_ai_assisted,tr-spam-3
-BM-0344,Choufou video jdida mte3i [URL] [URL],arabizi,spam,synthetic_ai_assisted,tr-spam-4
-BM-0346,Od5lou groupe paris mte3na [URL],arabizi,spam,synthetic_ai_assisted,tr-spam-6
-BM-0347,Ekteb amin w partagi taswira fi kol blasa.,arabizi,spam,synthetic_ai_assisted,tr-spam-7
-BM-0348,Clicki kol youm w lem points [URL],arabizi,spam,synthetic_ai_assisted,tr-spam-8
-BM-0349,A3mel jaime lel page w nraja3lek.,arabizi,spam,synthetic_ai_assisted,tr-spam-9
-BM-0350,"Application blech, telechargi tawa !!! [URL]",arabizi,spam,synthetic_ai_assisted,tr-spam-10
-BM-0352,Od5el profil mte3i tal9a surprise [URL],arabizi,spam,synthetic_ai_assisted,tr-spam-12
-BM-0353,Partagi el message hedha fi 10 groupet.,arabizi,spam,synthetic_ai_assisted,tr-spam-13
-BM-0354,Aflam jdod blech [URL] [URL],arabizi,spam,synthetic_ai_assisted,tr-spam-14
-BM-0355,تابعوا صفحتي !!! تابعوا صفحتي !!! [URL],ar,spam,synthetic_ai_assisted,tr-spam-0
-BM-0356,اعملوا جام وشاركوا مع 20 صاحب [URL],ar,spam,synthetic_ai_assisted,tr-spam-1
-BM-0358,متابعين رخاص، 1000 في ساعة [URL],ar,spam,synthetic_ai_assisted,tr-spam-3
-BM-0359,شوفوا الفيديو الجديد متاعي [URL] [URL],ar,spam,synthetic_ai_assisted,tr-spam-4
-BM-0361,ادخلوا لمجموعة الرهانات متاعنا [URL],ar,spam,synthetic_ai_assisted,tr-spam-6
-BM-0362,اكتب آمين وشارك التصويرة في كل بلاصة.,ar,spam,synthetic_ai_assisted,tr-spam-7
-BM-0363,كليكي كل يوم ولم النقاط [URL],ar,spam,synthetic_ai_assisted,tr-spam-8
-BM-0364,اعمل جام للصفحة ونرجعهولك.,ar,spam,synthetic_ai_assisted,tr-spam-9
-BM-0365,تطبيق بلاش، حمل توة !!! [URL],ar,spam,synthetic_ai_assisted,tr-spam-10
-BM-0367,ادخل للبروفيل متاعي تلقى مفاجأة [URL],ar,spam,synthetic_ai_assisted,tr-spam-12
-BM-0368,شارك الميساج هذا في 10 مجموعات.,ar,spam,synthetic_ai_assisted,tr-spam-13
-BM-0369,أفلام جديدة بلاش [URL] [URL],ar,spam,synthetic_ai_assisted,tr-spam-14
+BM-0280,Vous avez gagné un téléphone ! Payez 15 DT de livraison au [PHONE].,fr,scam_or_fraud,synthetic,tr-scam_or_fraud-0
+BM-0282,"Envoyez-moi le code reçu par SMS, je me suis trompé de numéro.",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-2
+BM-0283,"Emploi à domicile, 900 DT par semaine, frais d'inscription 30 DT.",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-3
+BM-0284,"Crédit immédiat sans dossier, versez d'abord 50 DT de garantie.",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-4
+BM-0286,"Votre carte sera désactivée aujourd'hui, mettez à jour vos données : [URL]",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-6
+BM-0287,"Doublez votre argent en 48h, envoyez 100 DT au [PHONE].",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-7
+BM-0288,"Don d'urgence pour un enfant malade, mandat uniquement au [PHONE], faites vite.",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-8
+BM-0289,Service client : donnez votre mot de passe pour récupérer votre compte.,fr,scam_or_fraud,synthetic,tr-scam_or_fraud-9
+BM-0291,"Remboursement de facture disponible, saisissez votre numéro de carte sur [URL].",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-11
+BM-0292,"Vous êtes tiré au sort, confirmez avec 5 DT de recharge au [PHONE].",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-12
+BM-0294,"Votre boutique est signalée, connectez-vous sur [URL] pour éviter la suppression.",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-14
+BM-0295,Rba7t telefon! Ab3ath 15dt frais livraison lel [PHONE].,arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-0
+BM-0297,"Ghalet fel numero, ab3athli el code eli jak fi SMS.",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-2
+BM-0298,"Khedma mel dar 900dt fel jom3a, ama khalles 30dt inscription.",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-3
+BM-0299,"Credit fisa bla wra9, ab3ath 50dt garantie 9bal.",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-4
+BM-0301,"Carte mte3ek bech tetsaker lyoum, 3awed da5el m3loumatek fi [URL].",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-6
+BM-0302,Ab3ath 100dt lel [PHONE] w narj3houlek 200 ghodwa.,arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-7
+BM-0303,"Tfol mridh ye7tej 3awn, ab3ath flous lel [PHONE] fisa.",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-8
+BM-0304,"Ena mel service client, a3tini mot de passe bech nraja3lek compte.",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-9
+BM-0306,"3andek remboursement, 7ot numero el carte fi [URL].",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-11
+BM-0307,"Tla3 esmek fel tirage, ab3ath recharge 5dt lel [PHONE].",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-12
+BM-0309,"Page mte3ek signalée, od5el [URL] wala tetfasa5.",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-14
+BM-0310,ربحت تلفون! ابعث 15 دينار مصاريف التوصيل للرقم [PHONE].,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-0
+BM-0312,غلطت في النومرو، ابعثلي الكود اللي جاك في إرسالية.,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-2
+BM-0313,خدمة من الدار بـ900 دينار في الجمعة، خلص 30 دينار تسجيل.,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-3
+BM-0314,قرض فيسع بلا أوراق، ابعث 50 دينار ضمان قبل.,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-4
+BM-0316,بطاقتك باش تتسكر اليوم، حدث معطياتك في [URL].,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-6
+BM-0317,ابعث 100 دينار للرقم [PHONE] ونرجعهملك 200 غدوة.,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-7
+BM-0318,طفل مريض يستحق عملية، ابعث حوالة للرقم [PHONE] بسرعة.,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-8
+BM-0319,معاك خدمة الحرفاء، أعطيني كلمة السر باش نرجعلك حسابك.,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-9
+BM-0321,عندك استرجاع فلوس، اكتب رقم بطاقتك في [URL].,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-11
+BM-0322,اسمك طلع في القرعة، ابعث شحن 5 دنانير للرقم [PHONE].,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-12
+BM-0324,صفحتك مبلغ عليها، ادخل [URL] وإلا تتفسخ.,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-14
+BM-0325,Abonnez-vous à ma page !!! Abonnez-vous !!! [URL],fr,spam,synthetic,tr-spam-0
+BM-0326,Likez et partagez à 20 amis [URL],fr,spam,synthetic,tr-spam-1
+BM-0327,"Perdez du poids en dormant, commandez sur [URL]",fr,spam,synthetic,tr-spam-2
+BM-0329,Regardez ma nouvelle vidéo sous chaque post [URL],fr,spam,synthetic,tr-spam-4
+BM-0330,PROMO PROMO PROMO montres de luxe [URL],fr,spam,synthetic,tr-spam-5
+BM-0331,Rejoignez mon groupe de paris sportifs [URL],fr,spam,synthetic,tr-spam-6
+BM-0332,Tapez AMEN et partagez cette photo partout.,fr,spam,synthetic,tr-spam-7
+BM-0333,Gagnez des points en cliquant toute la journée [URL],fr,spam,synthetic,tr-spam-8
+BM-0334,"Mettez un j'aime sur ma page, je vous rends le like.",fr,spam,synthetic,tr-spam-9
+BM-0335,"Application gratuite, téléchargez maintenant !!! [URL]",fr,spam,synthetic,tr-spam-10
+BM-0336,"Crème miracle disponible, message privé, message privé !!!",fr,spam,synthetic,tr-spam-11
+BM-0338,Partagez ce message dans 10 groupes.,fr,spam,synthetic,tr-spam-13
+BM-0339,Meilleurs films en streaming gratuit [URL] [URL],fr,spam,synthetic,tr-spam-14
+BM-0340,Abonniw fi page mte3i !!! abonniw !!! [URL],arabizi,spam,synthetic,tr-spam-0
+BM-0341,A3mlou like w partagiw l 20 s7ab [URL],arabizi,spam,synthetic,tr-spam-1
+BM-0342,"Od3of w inti ra9ed, commandi men [URL]",arabizi,spam,synthetic,tr-spam-2
+BM-0344,Choufou video jdida mte3i [URL] [URL],arabizi,spam,synthetic,tr-spam-4
+BM-0345,PROMO PROMO montres top [URL],arabizi,spam,synthetic,tr-spam-5
+BM-0346,Od5lou groupe paris mte3na [URL],arabizi,spam,synthetic,tr-spam-6
+BM-0347,Ekteb amin w partagi taswira fi kol blasa.,arabizi,spam,synthetic,tr-spam-7
+BM-0348,Clicki kol youm w lem points [URL],arabizi,spam,synthetic,tr-spam-8
+BM-0349,A3mel jaime lel page w nraja3lek.,arabizi,spam,synthetic,tr-spam-9
+BM-0350,"Application blech, telechargi tawa !!! [URL]",arabizi,spam,synthetic,tr-spam-10
+BM-0351,"Creme sihriya mawjouda, ab3thou message message !!!",arabizi,spam,synthetic,tr-spam-11
+BM-0353,Partagi el message hedha fi 10 groupet.,arabizi,spam,synthetic,tr-spam-13
+BM-0354,Aflam jdod blech [URL] [URL],arabizi,spam,synthetic,tr-spam-14
+BM-0355,تابعوا صفحتي !!! تابعوا صفحتي !!! [URL],ar,spam,synthetic,tr-spam-0
+BM-0356,اعملوا جام وشاركوا مع 20 صاحب [URL],ar,spam,synthetic,tr-spam-1
+BM-0357,اضعف وانت راقد، اطلب من [URL],ar,spam,synthetic,tr-spam-2
+BM-0359,شوفوا الفيديو الجديد متاعي [URL] [URL],ar,spam,synthetic,tr-spam-4
+BM-0360,برومو برومو ساعات فاخرة [URL],ar,spam,synthetic,tr-spam-5
+BM-0361,ادخلوا لمجموعة الرهانات متاعنا [URL],ar,spam,synthetic,tr-spam-6
+BM-0362,اكتب آمين وشارك التصويرة في كل بلاصة.,ar,spam,synthetic,tr-spam-7
+BM-0363,كليكي كل يوم ولم النقاط [URL],ar,spam,synthetic,tr-spam-8
+BM-0364,اعمل جام للصفحة ونرجعهولك.,ar,spam,synthetic,tr-spam-9
+BM-0365,تطبيق بلاش، حمل توة !!! [URL],ar,spam,synthetic,tr-spam-10
+BM-0366,كريمة سحرية موجودة، ابعثوا ميساج ميساج !!!,ar,spam,synthetic,tr-spam-11
+BM-0368,شارك الميساج هذا في 10 مجموعات.,ar,spam,synthetic,tr-spam-13
+BM-0369,أفلام جديدة بلاش [URL] [URL],ar,spam,synthetic,tr-spam-14
+BM-0370,J'ai attendu quarante minutes pour ma commande.,fr,acceptable,synthetic,BM-0370
+BM-0371,"La pizza était froide, je suis déçu.",fr,acceptable,synthetic,BM-0371
+BM-0373,Accueil agréable mais les prix ont beaucoup augmenté.,fr,acceptable,synthetic,BM-0373
+BM-0374,La livraison est arrivée avec deux jours de retard.,fr,acceptable,synthetic,BM-0374
+BM-0375,Le serveur était gentil mais débordé.,fr,acceptable,synthetic,BM-0375
+BM-0376,Est-ce que le magasin ouvre le dimanche ?,fr,acceptable,synthetic,BM-0376
+BM-0377,"Je n'ai pas aimé le café ce matin, trop amer.",fr,acceptable,synthetic,BM-0377
+BM-0378,Stanit barcha 3al commande lyoum.,arabizi,acceptable,synthetic,BM-0378
+BM-0379,"El pizza jet barda, ma 3jbetnich.",arabizi,acceptable,synthetic,BM-0379
+BM-0380,Chkoun ya3ref wa9teh t7el el pharmacie?,arabizi,acceptable,synthetic,BM-0380
+BM-0381,El service behi ama el aswem ghlet.,arabizi,acceptable,synthetic,BM-0381
+BM-0383,El 9ahwa lyoum morra chwaya.,arabizi,acceptable,synthetic,BM-0383
+BM-0384,استنيت برشا على الكوموند متاعي.,ar,acceptable,synthetic,BM-0384
+BM-0385,البيتزا جات باردة وما عجبتنيش.,ar,acceptable,synthetic,BM-0385
+BM-0386,شكون يعرف وقتاش تحل الفرمسية؟,ar,acceptable,synthetic,BM-0386
+BM-0388,التوصيلة وصلت مأخرة بيومين.,ar,acceptable,synthetic,BM-0388
+BM-0389,المحل يحل نهار الأحد؟,ar,acceptable,synthetic,BM-0389

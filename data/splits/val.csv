@@ -1,23 +1,24 @@
 ﻿id,text,script,label,source,group
-BM-0004,"Marché local actif ce samedi, fruits frais disponibles.",fr,acceptable,synthetic_bymap,BM-0004
-BM-0023,Insulte directe contre le gerant du commerce.,fr,hateful_or_insulting,synthetic_bymap,BM-0023
-BM-0038,"Compte suspendu, cliquez sur [URL] et saisissez votre code OTP.",fr,scam_or_fraud,synthetic_bymap,BM-0038
-BM-0074,رحلة ديو غدوة الصباح نحو صفاقس، فما بلايص فارغة.,ar,acceptable,synthetic_bymap,BM-0074
-BM-0077,إعلان محلي حول انقطاع مؤقت للماء في الحي.,ar,acceptable,synthetic_bymap,BM-0077
-BM-0110,تم تجميد حسابك، ادخل رمز التحقق عبر [URL].,ar,scam_or_fraud,synthetic_bymap,BM-0110
-BM-0185,Lien phishing yatlEB mot de passe w num carte [URL].,arabizi,scam_or_fraud,synthetic_bymap,BM-0185
-BM-0237,الجاهلة الماسونية مي مي ربي سبحانو ينتقم امثالك اعداء الاسلام,ar,hateful_or_insulting,T-HSAB:row2123,BM-0237
-BM-0243,نقبل المغربي تونس سود الأفارقة فغير مرحب تونس جراثيم فتاكة,ar,hateful_or_insulting,T-HSAB:row1270,BM-0243
-BM-0248,brabi chkoun ya3rf tiktok mte3ha chnwa esmou,arabizi,acceptable,TUNIZI:row1018,BM-0248
-BM-0252,ya3tik sa7a 7loua yeser,arabizi,acceptable,TUNIZI:row866,BM-0252
-BM-0263,[NAME] debe5 t es une merde sur tout niveaux,arabizi,hateful_or_insulting,TUNIZI:row1462,BM-0263
-BM-0268,tfouhe 3lika ya [NAME],arabizi,hateful_or_insulting,TUNIZI:row2908,BM-0268
-BM-0280,Vous avez gagné un téléphone ! Payez 15 DT de livraison au [PHONE].,fr,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-0
-BM-0295,Rba7t telefon! Ab3ath 15dt frais livraison lel [PHONE].,arabizi,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-0
-BM-0310,ربحت تلفون! ابعث 15 دينار مصاريف التوصيل للرقم [PHONE].,ar,scam_or_fraud,synthetic_ai_assisted,tr-scam_or_fraud-0
-BM-0327,"Perdez du poids en dormant, commandez sur [URL]",fr,spam,synthetic_ai_assisted,tr-spam-2
-BM-0336,"Crème miracle disponible, message privé, message privé !!!",fr,spam,synthetic_ai_assisted,tr-spam-11
-BM-0342,"Od3of w inti ra9ed, commandi men [URL]",arabizi,spam,synthetic_ai_assisted,tr-spam-2
-BM-0351,"Creme sihriya mawjouda, ab3thou message message !!!",arabizi,spam,synthetic_ai_assisted,tr-spam-11
-BM-0357,اضعف وانت راقد، اطلب من [URL],ar,spam,synthetic_ai_assisted,tr-spam-2
-BM-0366,كريمة سحرية موجودة، ابعثوا ميساج ميساج !!!,ar,spam,synthetic_ai_assisted,tr-spam-11
+BM-0021,Message insultant envers les habitants de cette region.,fr,hateful_or_insulting,synthetic_bymap,BM-0021
+BM-0057,"Programme de parrainage illimite, inscrivez-vous sur [URL].",fr,spam,synthetic_bymap,BM-0057
+BM-0128,اربح بسرعة مع منصة تداول مجانية [URL].,ar,spam,synthetic_bymap,BM-0128
+BM-0203,Lien bonus casino w jeux [URL].,arabizi,spam,synthetic_bymap,BM-0203
+BM-0222,بالرغم طريقته مسمومة الحديث كلامه مقنع وواقعي,ar,acceptable,T-HSAB:row4000,BM-0222
+BM-0235,امراة ممسوخة مشي متربية,ar,hateful_or_insulting,T-HSAB:row2801,BM-0235
+BM-0238,الحمار يحرب ربي ورسول,ar,hateful_or_insulting,T-HSAB:row5209,BM-0238
+BM-0247,ya rabi orzo9ni b wald al halal,arabizi,acceptable,TUNIZI:row8948,BM-0247
+BM-0251,carthage la hal9a 11 lakhra w mzalt mahabtetch,arabizi,acceptable,TUNIZI:row4903,BM-0251
+BM-0256,a5i tounes w lybia 5ewa 7ata naser inchalla,arabizi,acceptable,TUNIZI:row3296,BM-0256
+BM-0262,[NAME] ya bhim gara tu dit ninporye qoui cait ton probleme,arabizi,hateful_or_insulting,TUNIZI:row7639,BM-0262
+BM-0272,inti howa jahill y mt5lif,arabizi,hateful_or_insulting,TUNIZI:row2243,BM-0272
+BM-0281,"Votre colis est retenu, réglez les frais sur [URL] avant ce soir.",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-1
+BM-0285,"Je suis à l'étranger, payez l'acompte et je vous envoie les clés.",fr,scam_or_fraud,synthetic,tr-scam_or_fraud-5
+BM-0296,"Colis mte3ek wa9ef, khalles el frais fi [URL] 9bal el lil.",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-1
+BM-0300,"Ena fel kharej, ab3ath el avance w nab3athlek el mafate7.",arabizi,scam_or_fraud,synthetic,tr-scam_or_fraud-5
+BM-0311,طردك محبوس، خلص المعاليم في [URL] قبل الليلة.,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-1
+BM-0315,أنا في الخارج، ابعث التسبقة ونبعثلك المفاتيح.,ar,scam_or_fraud,synthetic,tr-scam_or_fraud-5
+BM-0328,"Followers pas chers, 1000 en une heure [URL]",fr,spam,synthetic,tr-spam-3
+BM-0343,"Followers rkhas, 1000 fi se3a [URL]",arabizi,spam,synthetic,tr-spam-3
+BM-0358,متابعين رخاص، 1000 في ساعة [URL],ar,spam,synthetic,tr-spam-3
+BM-0372,Quelqu'un connaît les horaires de la pharmacie ?,fr,acceptable,synthetic,BM-0372
+BM-0387,الخدمة باهية أما الأسوام غلات.,ar,acceptable,synthetic,BM-0387

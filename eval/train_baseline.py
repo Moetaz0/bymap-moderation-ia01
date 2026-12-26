@@ -14,6 +14,9 @@ from sklearn.model_selection import StratifiedGroupKFold
 from sklearn.pipeline import FeatureUnion, Pipeline
 from sklearn.svm import LinearSVC
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from app.preprocess import preprocess  # noqa: E402
+
 LABELS = ["acceptable", "hateful_or_insulting", "scam_or_fraud", "spam"]
 SCRIPTS = ["ar", "arabizi", "fr"]
 
@@ -40,7 +43,7 @@ def predict_one(pipeline, text):
     """Safe prediction: blank text gets no label and goes to human review."""
     if not isinstance(text, str) or not text.strip():
         return {"label": None, "score": 0.0, "needs_review": True}
-    proba = pipeline.predict_proba([text.strip()])[0]
+    proba = pipeline.predict_proba([preprocess(text)])[0]
     best = proba.argmax()
     return {"label": str(pipeline.classes_[best]), "score": float(proba[best]),
             "needs_review": False}
@@ -105,6 +108,8 @@ def main():
 
     data = {s: pd.read_csv(Path(args.splits_dir) / f"{s}.csv", encoding="utf-8-sig")
             for s in ("train", "val", "test")}
+    for frame in data.values():
+        frame["text"] = frame.text.map(preprocess)
     train = data["train"]
     # CV uses train + val only, so test stays untouched
     dev = pd.concat([train, data["val"]], ignore_index=True)

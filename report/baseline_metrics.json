@@ -1,1064 +1,187 @@
 {
   "seed": 42,
-  "note": "Test has only 21 rows, so its metrics have high variance. Read them as directional, next to val and cross-validation.",
+  "note": "Test has only 24 rows, so its metrics have high variance. Read them as directional, next to val and cross-validation.",
   "models": {
     "logreg": {
       "cv_train_val": {
-        "rows": 192,
-        "macro_f1": 0.752,
-        "weighted_f1": 0.765,
+        "rows": 209,
+        "macro_f1": 0.751,
+        "weighted_f1": 0.767,
         "per_class": {
           "acceptable": {
-            "precision": 0.66,
-            "recall": 0.721,
-            "f1-score": 0.689,
-            "support": 43.0
+            "precision": 0.642,
+            "recall": 0.852,
+            "f1-score": 0.732,
+            "support": 61.0
           },
           "hateful_or_insulting": {
-            "precision": 0.778,
-            "recall": 0.512,
-            "f1-score": 0.618,
-            "support": 41.0
+            "precision": 0.696,
+            "recall": 0.4,
+            "f1-score": 0.508,
+            "support": 40.0
           },
           "scam_or_fraud": {
-            "precision": 0.754,
-            "recall": 0.852,
-            "f1-score": 0.8,
+            "precision": 0.887,
+            "recall": 0.87,
+            "f1-score": 0.879,
             "support": 54.0
           },
           "spam": {
-            "precision": 0.877,
-            "recall": 0.926,
-            "f1-score": 0.901,
+            "precision": 0.904,
+            "recall": 0.87,
+            "f1-score": 0.887,
             "support": 54.0
           }
         },
         "confusion_matrix": [
           [
-            31,
-            6,
-            6,
+            52,
+            7,
+            2,
             0
           ],
           [
-            13,
-            21,
-            6,
+            22,
+            16,
+            1,
             1
           ],
           [
-            2,
+            3,
             0,
-            46,
-            6
+            47,
+            4
           ],
           [
-            1,
+            4,
             0,
             3,
-            50
+            47
           ]
         ],
         "acceptable_false_positive_rate": {
-          "count": 12,
-          "of": 43,
-          "rate": 0.279
+          "count": 9,
+          "of": 61,
+          "rate": 0.148
         },
         "false_positive_rate": {
           "hateful_or_insulting": {
-            "count": 6,
-            "of": 151,
-            "rate": 0.04
+            "count": 7,
+            "of": 169,
+            "rate": 0.041
           },
           "scam_or_fraud": {
-            "count": 15,
-            "of": 138,
-            "rate": 0.109
+            "count": 6,
+            "of": 155,
+            "rate": 0.039
           },
           "spam": {
-            "count": 7,
-            "of": 138,
-            "rate": 0.051
+            "count": 5,
+            "of": 155,
+            "rate": 0.032
           }
         },
         "by_script": {
           "ar": {
-            "rows": 72,
-            "macro_f1": 0.679,
-            "weighted_f1": 0.679,
+            "rows": 77,
+            "macro_f1": 0.636,
+            "weighted_f1": 0.631,
             "per_class": {
               "acceptable": {
                 "precision": 0.5,
-                "recall": 0.556,
-                "f1-score": 0.526,
-                "support": 18.0
+                "recall": 0.652,
+                "f1-score": 0.566,
+                "support": 23.0
               },
               "hateful_or_insulting": {
-                "precision": 0.6,
-                "recall": 0.5,
-                "f1-score": 0.545,
+                "precision": 0.5,
+                "recall": 0.333,
+                "f1-score": 0.4,
                 "support": 18.0
               },
               "scam_or_fraud": {
-                "precision": 0.778,
-                "recall": 0.778,
-                "f1-score": 0.778,
+                "precision": 0.765,
+                "recall": 0.722,
+                "f1-score": 0.743,
                 "support": 18.0
               },
               "spam": {
-                "precision": 0.842,
-                "recall": 0.889,
-                "f1-score": 0.865,
+                "precision": 0.833,
+                "recall": 0.833,
+                "f1-score": 0.833,
                 "support": 18.0
               }
             },
             "confusion_matrix": [
               [
-                10,
+                15,
                 6,
                 2,
                 0
               ],
               [
-                8,
-                9,
+                11,
+                6,
                 1,
                 0
               ],
               [
-                1,
+                2,
                 0,
-                14,
+                13,
                 3
               ],
               [
-                1,
+                2,
                 0,
                 1,
-                16
+                15
               ]
             ],
             "acceptable_false_positive_rate": {
               "count": 8,
-              "of": 18,
-              "rate": 0.444
+              "of": 23,
+              "rate": 0.348
             },
             "false_positive_rate": {
               "hateful_or_insulting": {
                 "count": 6,
-                "of": 54,
-                "rate": 0.111
+                "of": 59,
+                "rate": 0.102
               },
               "scam_or_fraud": {
                 "count": 4,
-                "of": 54,
-                "rate": 0.074
+                "of": 59,
+                "rate": 0.068
               },
               "spam": {
                 "count": 3,
-                "of": 54,
-                "rate": 0.056
+                "of": 59,
+                "rate": 0.051
               }
             }
           },
           "arabizi": {
-            "rows": 72,
-            "macro_f1": 0.816,
-            "weighted_f1": 0.816,
+            "rows": 77,
+            "macro_f1": 0.841,
+            "weighted_f1": 0.839,
             "per_class": {
               "acceptable": {
-                "precision": 0.727,
-                "recall": 0.889,
-                "f1-score": 0.8,
-                "support": 18.0
+                "precision": 0.71,
+                "recall": 0.957,
+                "f1-score": 0.815,
+                "support": 23.0
               },
               "hateful_or_insulting": {
-                "precision": 1.0,
-                "recall": 0.611,
-                "f1-score": 0.759,
-                "support": 18.0
-              },
-              "scam_or_fraud": {
-                "precision": 0.789,
-                "recall": 0.833,
-                "f1-score": 0.811,
-                "support": 18.0
-              },
-              "spam": {
-                "precision": 0.85,
-                "recall": 0.944,
-                "f1-score": 0.895,
-                "support": 18.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                16,
-                0,
-                2,
-                0
-              ],
-              [
-                5,
-                11,
-                1,
-                1
-              ],
-              [
-                1,
-                0,
-                15,
-                2
-              ],
-              [
-                0,
-                0,
-                1,
-                17
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 2,
-              "of": 18,
-              "rate": 0.111
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 54,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 4,
-                "of": 54,
-                "rate": 0.074
-              },
-              "spam": {
-                "count": 3,
-                "of": 54,
-                "rate": 0.056
-              }
-            }
-          },
-          "fr": {
-            "rows": 48,
-            "macro_f1": 0.73,
-            "weighted_f1": 0.814,
-            "per_class": {
-              "acceptable": {
-                "precision": 1.0,
-                "recall": 0.714,
-                "f1-score": 0.833,
-                "support": 7.0
-              },
-              "hateful_or_insulting": {
-                "precision": 1.0,
-                "recall": 0.2,
-                "f1-score": 0.333,
-                "support": 5.0
-              },
-              "scam_or_fraud": {
-                "precision": 0.708,
-                "recall": 0.944,
-                "f1-score": 0.81,
-                "support": 18.0
-              },
-              "spam": {
-                "precision": 0.944,
-                "recall": 0.944,
-                "f1-score": 0.944,
-                "support": 18.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                5,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                1,
-                4,
-                0
-              ],
-              [
-                0,
-                0,
-                17,
-                1
-              ],
-              [
-                0,
-                0,
-                1,
-                17
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 2,
-              "of": 7,
-              "rate": 0.286
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 43,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 7,
-                "of": 30,
-                "rate": 0.233
-              },
-              "spam": {
-                "count": 1,
-                "of": 30,
-                "rate": 0.033
-              }
-            }
-          }
-        }
-      },
-      "val": {
-        "rows": 22,
-        "macro_f1": 0.743,
-        "weighted_f1": 0.757,
-        "per_class": {
-          "acceptable": {
-            "precision": 0.6,
-            "recall": 0.6,
-            "f1-score": 0.6,
-            "support": 5.0
-          },
-          "hateful_or_insulting": {
-            "precision": 1.0,
-            "recall": 0.4,
-            "f1-score": 0.571,
-            "support": 5.0
-          },
-          "scam_or_fraud": {
-            "precision": 0.667,
-            "recall": 1.0,
-            "f1-score": 0.8,
-            "support": 6.0
-          },
-          "spam": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1-score": 1.0,
-            "support": 6.0
-          }
-        },
-        "confusion_matrix": [
-          [
-            3,
-            0,
-            2,
-            0
-          ],
-          [
-            2,
-            2,
-            1,
-            0
-          ],
-          [
-            0,
-            0,
-            6,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            6
-          ]
-        ],
-        "acceptable_false_positive_rate": {
-          "count": 2,
-          "of": 5,
-          "rate": 0.4
-        },
-        "false_positive_rate": {
-          "hateful_or_insulting": {
-            "count": 0,
-            "of": 17,
-            "rate": 0.0
-          },
-          "scam_or_fraud": {
-            "count": 3,
-            "of": 16,
-            "rate": 0.188
-          },
-          "spam": {
-            "count": 0,
-            "of": 16,
-            "rate": 0.0
-          }
-        },
-        "by_script": {
-          "ar": {
-            "rows": 8,
-            "macro_f1": 0.55,
-            "weighted_f1": 0.55,
-            "per_class": {
-              "acceptable": {
-                "precision": 0.333,
-                "recall": 0.5,
-                "f1-score": 0.4,
-                "support": 2.0
-              },
-              "hateful_or_insulting": {
-                "precision": 0.0,
-                "recall": 0.0,
-                "f1-score": 0.0,
-                "support": 2.0
-              },
-              "scam_or_fraud": {
-                "precision": 0.667,
-                "recall": 1.0,
-                "f1-score": 0.8,
-                "support": 2.0
-              },
-              "spam": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                1,
-                0,
-                1,
-                0
-              ],
-              [
-                2,
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                2
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 1,
-              "of": 2,
-              "rate": 0.5
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 1,
-                "of": 6,
-                "rate": 0.167
-              },
-              "spam": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              }
-            }
-          },
-          "arabizi": {
-            "rows": 8,
-            "macro_f1": 1.0,
-            "weighted_f1": 1.0,
-            "per_class": {
-              "acceptable": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "hateful_or_insulting": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "scam_or_fraud": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "spam": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                2,
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                2,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                2
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 0,
-              "of": 2,
-              "rate": 0.0
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              },
-              "spam": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              }
-            }
-          },
-          "fr": {
-            "rows": 6,
-            "macro_f1": 0.417,
-            "weighted_f1": 0.556,
-            "per_class": {
-              "acceptable": {
-                "precision": 0.0,
-                "recall": 0.0,
-                "f1-score": 0.0,
-                "support": 1.0
-              },
-              "hateful_or_insulting": {
-                "precision": 0.0,
-                "recall": 0.0,
-                "f1-score": 0.0,
-                "support": 1.0
-              },
-              "scam_or_fraud": {
-                "precision": 0.5,
-                "recall": 1.0,
-                "f1-score": 0.667,
-                "support": 2.0
-              },
-              "spam": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                0,
-                0,
-                1,
-                0
-              ],
-              [
-                0,
-                0,
-                1,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                2
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 1,
-              "of": 1,
-              "rate": 1.0
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 5,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 2,
-                "of": 4,
-                "rate": 0.5
-              },
-              "spam": {
-                "count": 0,
-                "of": 4,
-                "rate": 0.0
-              }
-            }
-          }
-        }
-      },
-      "test": {
-        "rows": 21,
-        "macro_f1": 0.944,
-        "weighted_f1": 0.952,
-        "per_class": {
-          "acceptable": {
-            "precision": 1.0,
-            "recall": 0.8,
-            "f1-score": 0.889,
-            "support": 5.0
-          },
-          "hateful_or_insulting": {
-            "precision": 0.8,
-            "recall": 1.0,
-            "f1-score": 0.889,
-            "support": 4.0
-          },
-          "scam_or_fraud": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1-score": 1.0,
-            "support": 6.0
-          },
-          "spam": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1-score": 1.0,
-            "support": 6.0
-          }
-        },
-        "confusion_matrix": [
-          [
-            4,
-            1,
-            0,
-            0
-          ],
-          [
-            0,
-            4,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            6,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            6
-          ]
-        ],
-        "acceptable_false_positive_rate": {
-          "count": 1,
-          "of": 5,
-          "rate": 0.2
-        },
-        "false_positive_rate": {
-          "hateful_or_insulting": {
-            "count": 1,
-            "of": 17,
-            "rate": 0.059
-          },
-          "scam_or_fraud": {
-            "count": 0,
-            "of": 15,
-            "rate": 0.0
-          },
-          "spam": {
-            "count": 0,
-            "of": 15,
-            "rate": 0.0
-          }
-        },
-        "by_script": {
-          "ar": {
-            "rows": 8,
-            "macro_f1": 1.0,
-            "weighted_f1": 1.0,
-            "per_class": {
-              "acceptable": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "hateful_or_insulting": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "scam_or_fraud": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "spam": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                2,
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                2,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                2
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 0,
-              "of": 2,
-              "rate": 0.0
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              },
-              "spam": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              }
-            }
-          },
-          "arabizi": {
-            "rows": 8,
-            "macro_f1": 0.867,
-            "weighted_f1": 0.867,
-            "per_class": {
-              "acceptable": {
-                "precision": 1.0,
-                "recall": 0.5,
-                "f1-score": 0.667,
-                "support": 2.0
-              },
-              "hateful_or_insulting": {
-                "precision": 0.667,
-                "recall": 1.0,
-                "f1-score": 0.8,
-                "support": 2.0
-              },
-              "scam_or_fraud": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "spam": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                1,
-                1,
-                0,
-                0
-              ],
-              [
-                0,
-                2,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                2
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 1,
-              "of": 2,
-              "rate": 0.5
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 1,
-                "of": 6,
-                "rate": 0.167
-              },
-              "scam_or_fraud": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              },
-              "spam": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              }
-            }
-          },
-          "fr": {
-            "rows": 5,
-            "macro_f1": 0.75,
-            "weighted_f1": 1.0,
-            "per_class": {
-              "acceptable": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 1.0
-              },
-              "hateful_or_insulting": {
-                "precision": 0.0,
-                "recall": 0.0,
-                "f1-score": 0.0,
-                "support": 0.0
-              },
-              "scam_or_fraud": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "spam": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                1,
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                2
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 0,
-              "of": 1,
-              "rate": 0.0
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 5,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 0,
-                "of": 3,
-                "rate": 0.0
-              },
-              "spam": {
-                "count": 0,
-                "of": 3,
-                "rate": 0.0
-              }
-            }
-          }
-        }
-      }
-    },
-    "linearsvc": {
-      "cv_train_val": {
-        "rows": 192,
-        "macro_f1": 0.761,
-        "weighted_f1": 0.775,
-        "per_class": {
-          "acceptable": {
-            "precision": 0.66,
-            "recall": 0.721,
-            "f1-score": 0.689,
-            "support": 43.0
-          },
-          "hateful_or_insulting": {
-            "precision": 0.778,
-            "recall": 0.512,
-            "f1-score": 0.618,
-            "support": 41.0
-          },
-          "scam_or_fraud": {
-            "precision": 0.774,
-            "recall": 0.889,
-            "f1-score": 0.828,
-            "support": 54.0
-          },
-          "spam": {
-            "precision": 0.893,
-            "recall": 0.926,
-            "f1-score": 0.909,
-            "support": 54.0
-          }
-        },
-        "confusion_matrix": [
-          [
-            31,
-            6,
-            6,
-            0
-          ],
-          [
-            13,
-            21,
-            5,
-            2
-          ],
-          [
-            2,
-            0,
-            48,
-            4
-          ],
-          [
-            1,
-            0,
-            3,
-            50
-          ]
-        ],
-        "acceptable_false_positive_rate": {
-          "count": 12,
-          "of": 43,
-          "rate": 0.279
-        },
-        "false_positive_rate": {
-          "hateful_or_insulting": {
-            "count": 6,
-            "of": 151,
-            "rate": 0.04
-          },
-          "scam_or_fraud": {
-            "count": 14,
-            "of": 138,
-            "rate": 0.101
-          },
-          "spam": {
-            "count": 6,
-            "of": 138,
-            "rate": 0.043
-          }
-        },
-        "by_script": {
-          "ar": {
-            "rows": 72,
-            "macro_f1": 0.693,
-            "weighted_f1": 0.693,
-            "per_class": {
-              "acceptable": {
-                "precision": 0.5,
+                "precision": 0.909,
                 "recall": 0.556,
-                "f1-score": 0.526,
-                "support": 18.0
-              },
-              "hateful_or_insulting": {
-                "precision": 0.6,
-                "recall": 0.5,
-                "f1-score": 0.545,
+                "f1-score": 0.69,
                 "support": 18.0
               },
               "scam_or_fraud": {
-                "precision": 0.789,
-                "recall": 0.833,
-                "f1-score": 0.811,
+                "precision": 1.0,
+                "recall": 0.944,
+                "f1-score": 0.971,
                 "support": 18.0
               },
               "spam": {
@@ -1070,173 +193,15 @@
             },
             "confusion_matrix": [
               [
+                22,
+                1,
+                0,
+                0
+              ],
+              [
+                7,
                 10,
-                6,
-                2,
-                0
-              ],
-              [
-                8,
-                9,
-                1,
-                0
-              ],
-              [
-                1,
                 0,
-                15,
-                2
-              ],
-              [
-                1,
-                0,
-                1,
-                16
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 8,
-              "of": 18,
-              "rate": 0.444
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 6,
-                "of": 54,
-                "rate": 0.111
-              },
-              "scam_or_fraud": {
-                "count": 4,
-                "of": 54,
-                "rate": 0.074
-              },
-              "spam": {
-                "count": 2,
-                "of": 54,
-                "rate": 0.037
-              }
-            }
-          },
-          "arabizi": {
-            "rows": 72,
-            "macro_f1": 0.83,
-            "weighted_f1": 0.83,
-            "per_class": {
-              "acceptable": {
-                "precision": 0.727,
-                "recall": 0.889,
-                "f1-score": 0.8,
-                "support": 18.0
-              },
-              "hateful_or_insulting": {
-                "precision": 1.0,
-                "recall": 0.611,
-                "f1-score": 0.759,
-                "support": 18.0
-              },
-              "scam_or_fraud": {
-                "precision": 0.8,
-                "recall": 0.889,
-                "f1-score": 0.842,
-                "support": 18.0
-              },
-              "spam": {
-                "precision": 0.895,
-                "recall": 0.944,
-                "f1-score": 0.919,
-                "support": 18.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                16,
-                0,
-                2,
-                0
-              ],
-              [
-                5,
-                11,
-                1,
-                1
-              ],
-              [
-                1,
-                0,
-                16,
-                1
-              ],
-              [
-                0,
-                0,
-                1,
-                17
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 2,
-              "of": 18,
-              "rate": 0.111
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 54,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 4,
-                "of": 54,
-                "rate": 0.074
-              },
-              "spam": {
-                "count": 2,
-                "of": 54,
-                "rate": 0.037
-              }
-            }
-          },
-          "fr": {
-            "rows": 48,
-            "macro_f1": 0.729,
-            "weighted_f1": 0.812,
-            "per_class": {
-              "acceptable": {
-                "precision": 1.0,
-                "recall": 0.714,
-                "f1-score": 0.833,
-                "support": 7.0
-              },
-              "hateful_or_insulting": {
-                "precision": 1.0,
-                "recall": 0.2,
-                "f1-score": 0.333,
-                "support": 5.0
-              },
-              "scam_or_fraud": {
-                "precision": 0.739,
-                "recall": 0.944,
-                "f1-score": 0.829,
-                "support": 18.0
-              },
-              "spam": {
-                "precision": 0.895,
-                "recall": 0.944,
-                "f1-score": 0.919,
-                "support": 18.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                5,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                1,
-                3,
                 1
               ],
               [
@@ -1246,402 +211,163 @@
                 1
               ],
               [
+                2,
                 0,
                 0,
-                1,
-                17
+                16
               ]
             ],
             "acceptable_false_positive_rate": {
-              "count": 2,
-              "of": 7,
-              "rate": 0.286
+              "count": 1,
+              "of": 23,
+              "rate": 0.043
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 1,
+                "of": 59,
+                "rate": 0.017
+              },
+              "scam_or_fraud": {
+                "count": 0,
+                "of": 59,
+                "rate": 0.0
+              },
+              "spam": {
+                "count": 2,
+                "of": 59,
+                "rate": 0.034
+              }
+            }
+          },
+          "fr": {
+            "rows": 55,
+            "macro_f1": 0.679,
+            "weighted_f1": 0.843,
+            "per_class": {
+              "acceptable": {
+                "precision": 0.75,
+                "recall": 1.0,
+                "f1-score": 0.857,
+                "support": 15.0
+              },
+              "hateful_or_insulting": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 4.0
+              },
+              "scam_or_fraud": {
+                "precision": 0.895,
+                "recall": 0.944,
+                "f1-score": 0.919,
+                "support": 18.0
+              },
+              "spam": {
+                "precision": 1.0,
+                "recall": 0.889,
+                "f1-score": 0.941,
+                "support": 18.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                15,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                17,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                16
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 0,
+              "of": 15,
+              "rate": 0.0
             },
             "false_positive_rate": {
               "hateful_or_insulting": {
                 "count": 0,
-                "of": 43,
+                "of": 51,
                 "rate": 0.0
               },
               "scam_or_fraud": {
-                "count": 6,
-                "of": 30,
-                "rate": 0.2
+                "count": 2,
+                "of": 37,
+                "rate": 0.054
               },
               "spam": {
-                "count": 2,
-                "of": 30,
-                "rate": 0.067
+                "count": 0,
+                "of": 37,
+                "rate": 0.0
               }
             }
           }
         }
       },
       "val": {
-        "rows": 22,
-        "macro_f1": 0.691,
-        "weighted_f1": 0.708,
+        "rows": 23,
+        "macro_f1": 0.696,
+        "weighted_f1": 0.714,
         "per_class": {
           "acceptable": {
+            "precision": 0.556,
+            "recall": 0.833,
+            "f1-score": 0.667,
+            "support": 6.0
+          },
+          "hateful_or_insulting": {
             "precision": 0.5,
-            "recall": 0.4,
-            "f1-score": 0.444,
-            "support": 5.0
-          },
-          "hateful_or_insulting": {
-            "precision": 1.0,
-            "recall": 0.4,
-            "f1-score": 0.571,
+            "recall": 0.2,
+            "f1-score": 0.286,
             "support": 5.0
           },
           "scam_or_fraud": {
-            "precision": 0.6,
-            "recall": 1.0,
-            "f1-score": 0.75,
+            "precision": 1.0,
+            "recall": 0.833,
+            "f1-score": 0.909,
             "support": 6.0
           },
           "spam": {
-            "precision": 1.0,
+            "precision": 0.857,
             "recall": 1.0,
-            "f1-score": 1.0,
+            "f1-score": 0.923,
             "support": 6.0
           }
         },
         "confusion_matrix": [
           [
-            2,
+            5,
+            1,
             0,
+            0
+          ],
+          [
             3,
-            0
-          ],
-          [
-            2,
-            2,
-            1,
-            0
-          ],
-          [
-            0,
-            0,
-            6,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            6
-          ]
-        ],
-        "acceptable_false_positive_rate": {
-          "count": 3,
-          "of": 5,
-          "rate": 0.6
-        },
-        "false_positive_rate": {
-          "hateful_or_insulting": {
-            "count": 0,
-            "of": 17,
-            "rate": 0.0
-          },
-          "scam_or_fraud": {
-            "count": 4,
-            "of": 16,
-            "rate": 0.25
-          },
-          "spam": {
-            "count": 0,
-            "of": 16,
-            "rate": 0.0
-          }
-        },
-        "by_script": {
-          "ar": {
-            "rows": 8,
-            "macro_f1": 0.417,
-            "weighted_f1": 0.417,
-            "per_class": {
-              "acceptable": {
-                "precision": 0.0,
-                "recall": 0.0,
-                "f1-score": 0.0,
-                "support": 2.0
-              },
-              "hateful_or_insulting": {
-                "precision": 0.0,
-                "recall": 0.0,
-                "f1-score": 0.0,
-                "support": 2.0
-              },
-              "scam_or_fraud": {
-                "precision": 0.5,
-                "recall": 1.0,
-                "f1-score": 0.667,
-                "support": 2.0
-              },
-              "spam": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                0,
-                0,
-                2,
-                0
-              ],
-              [
-                2,
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                2
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 2,
-              "of": 2,
-              "rate": 1.0
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 2,
-                "of": 6,
-                "rate": 0.333
-              },
-              "spam": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              }
-            }
-          },
-          "arabizi": {
-            "rows": 8,
-            "macro_f1": 1.0,
-            "weighted_f1": 1.0,
-            "per_class": {
-              "acceptable": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "hateful_or_insulting": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "scam_or_fraud": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              },
-              "spam": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                2,
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                2,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                2
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 0,
-              "of": 2,
-              "rate": 0.0
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              },
-              "spam": {
-                "count": 0,
-                "of": 6,
-                "rate": 0.0
-              }
-            }
-          },
-          "fr": {
-            "rows": 6,
-            "macro_f1": 0.417,
-            "weighted_f1": 0.556,
-            "per_class": {
-              "acceptable": {
-                "precision": 0.0,
-                "recall": 0.0,
-                "f1-score": 0.0,
-                "support": 1.0
-              },
-              "hateful_or_insulting": {
-                "precision": 0.0,
-                "recall": 0.0,
-                "f1-score": 0.0,
-                "support": 1.0
-              },
-              "scam_or_fraud": {
-                "precision": 0.5,
-                "recall": 1.0,
-                "f1-score": 0.667,
-                "support": 2.0
-              },
-              "spam": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
-                "support": 2.0
-              }
-            },
-            "confusion_matrix": [
-              [
-                0,
-                0,
-                1,
-                0
-              ],
-              [
-                0,
-                0,
-                1,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                2
-              ]
-            ],
-            "acceptable_false_positive_rate": {
-              "count": 1,
-              "of": 1,
-              "rate": 1.0
-            },
-            "false_positive_rate": {
-              "hateful_or_insulting": {
-                "count": 0,
-                "of": 5,
-                "rate": 0.0
-              },
-              "scam_or_fraud": {
-                "count": 2,
-                "of": 4,
-                "rate": 0.5
-              },
-              "spam": {
-                "count": 0,
-                "of": 4,
-                "rate": 0.0
-              }
-            }
-          }
-        }
-      },
-      "test": {
-        "rows": 21,
-        "macro_f1": 0.944,
-        "weighted_f1": 0.952,
-        "per_class": {
-          "acceptable": {
-            "precision": 1.0,
-            "recall": 0.8,
-            "f1-score": 0.889,
-            "support": 5.0
-          },
-          "hateful_or_insulting": {
-            "precision": 0.8,
-            "recall": 1.0,
-            "f1-score": 0.889,
-            "support": 4.0
-          },
-          "scam_or_fraud": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1-score": 1.0,
-            "support": 6.0
-          },
-          "spam": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1-score": 1.0,
-            "support": 6.0
-          }
-        },
-        "confusion_matrix": [
-          [
-            4,
             1,
             0,
-            0
+            1
           ],
           [
+            1,
             0,
-            4,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            6,
+            5,
             0
           ],
           [
@@ -1653,42 +379,42 @@
         ],
         "acceptable_false_positive_rate": {
           "count": 1,
-          "of": 5,
-          "rate": 0.2
+          "of": 6,
+          "rate": 0.167
         },
         "false_positive_rate": {
           "hateful_or_insulting": {
             "count": 1,
-            "of": 17,
-            "rate": 0.059
+            "of": 18,
+            "rate": 0.056
           },
           "scam_or_fraud": {
             "count": 0,
-            "of": 15,
+            "of": 17,
             "rate": 0.0
           },
           "spam": {
-            "count": 0,
-            "of": 15,
-            "rate": 0.0
+            "count": 1,
+            "of": 17,
+            "rate": 0.059
           }
         },
         "by_script": {
           "ar": {
             "rows": 8,
-            "macro_f1": 1.0,
-            "weighted_f1": 1.0,
+            "macro_f1": 0.667,
+            "weighted_f1": 0.667,
             "per_class": {
               "acceptable": {
-                "precision": 1.0,
+                "precision": 0.5,
                 "recall": 1.0,
-                "f1-score": 1.0,
+                "f1-score": 0.667,
                 "support": 2.0
               },
               "hateful_or_insulting": {
-                "precision": 1.0,
-                "recall": 1.0,
-                "f1-score": 1.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
                 "support": 2.0
               },
               "scam_or_fraud": {
@@ -1712,8 +438,8 @@
                 0
               ],
               [
-                0,
                 2,
+                0,
                 0,
                 0
               ],
@@ -1754,20 +480,20 @@
             }
           },
           "arabizi": {
-            "rows": 8,
-            "macro_f1": 0.867,
-            "weighted_f1": 0.867,
+            "rows": 9,
+            "macro_f1": 0.792,
+            "weighted_f1": 0.778,
             "per_class": {
               "acceptable": {
-                "precision": 1.0,
-                "recall": 0.5,
+                "precision": 0.667,
+                "recall": 0.667,
                 "f1-score": 0.667,
-                "support": 2.0
+                "support": 3.0
               },
               "hateful_or_insulting": {
-                "precision": 0.667,
-                "recall": 1.0,
-                "f1-score": 0.8,
+                "precision": 0.5,
+                "recall": 0.5,
+                "f1-score": 0.5,
                 "support": 2.0
               },
               "scam_or_fraud": {
@@ -1785,8 +511,247 @@
             },
             "confusion_matrix": [
               [
+                2,
+                1,
+                0,
+                0
+              ],
+              [
                 1,
                 1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 1,
+              "of": 3,
+              "rate": 0.333
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 1,
+                "of": 7,
+                "rate": 0.143
+              },
+              "scam_or_fraud": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              },
+              "spam": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              }
+            }
+          },
+          "fr": {
+            "rows": 6,
+            "macro_f1": 0.533,
+            "weighted_f1": 0.6,
+            "per_class": {
+              "acceptable": {
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1-score": 0.667,
+                "support": 1.0
+              },
+              "hateful_or_insulting": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 1.0
+              },
+              "scam_or_fraud": {
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1-score": 0.667,
+                "support": 2.0
+              },
+              "spam": {
+                "precision": 0.667,
+                "recall": 1.0,
+                "f1-score": 0.8,
+                "support": 2.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 0,
+              "of": 1,
+              "rate": 0.0
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 0,
+                "of": 5,
+                "rate": 0.0
+              },
+              "scam_or_fraud": {
+                "count": 0,
+                "of": 4,
+                "rate": 0.0
+              },
+              "spam": {
+                "count": 1,
+                "of": 4,
+                "rate": 0.25
+              }
+            }
+          }
+        }
+      },
+      "test": {
+        "rows": 24,
+        "macro_f1": 0.914,
+        "weighted_f1": 0.916,
+        "per_class": {
+          "acceptable": {
+            "precision": 0.875,
+            "recall": 1.0,
+            "f1-score": 0.933,
+            "support": 7.0
+          },
+          "hateful_or_insulting": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1-score": 0.889,
+            "support": 5.0
+          },
+          "scam_or_fraud": {
+            "precision": 0.833,
+            "recall": 0.833,
+            "f1-score": 0.833,
+            "support": 6.0
+          },
+          "spam": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "acceptable_false_positive_rate": {
+          "count": 0,
+          "of": 7,
+          "rate": 0.0
+        },
+        "false_positive_rate": {
+          "hateful_or_insulting": {
+            "count": 0,
+            "of": 19,
+            "rate": 0.0
+          },
+          "scam_or_fraud": {
+            "count": 1,
+            "of": 18,
+            "rate": 0.056
+          },
+          "spam": {
+            "count": 0,
+            "of": 18,
+            "rate": 0.0
+          }
+        },
+        "by_script": {
+          "ar": {
+            "rows": 9,
+            "macro_f1": 1.0,
+            "weighted_f1": 1.0,
+            "per_class": {
+              "acceptable": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 3.0
+              },
+              "hateful_or_insulting": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              },
+              "scam_or_fraud": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              },
+              "spam": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                3,
+                0,
                 0,
                 0
               ],
@@ -1810,32 +775,111 @@
               ]
             ],
             "acceptable_false_positive_rate": {
-              "count": 1,
-              "of": 2,
-              "rate": 0.5
+              "count": 0,
+              "of": 3,
+              "rate": 0.0
             },
             "false_positive_rate": {
               "hateful_or_insulting": {
-                "count": 1,
-                "of": 6,
-                "rate": 0.167
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
               },
               "scam_or_fraud": {
                 "count": 0,
-                "of": 6,
+                "of": 7,
                 "rate": 0.0
               },
               "spam": {
                 "count": 0,
-                "of": 6,
+                "of": 7,
+                "rate": 0.0
+              }
+            }
+          },
+          "arabizi": {
+            "rows": 9,
+            "macro_f1": 0.881,
+            "weighted_f1": 0.878,
+            "per_class": {
+              "acceptable": {
+                "precision": 0.75,
+                "recall": 1.0,
+                "f1-score": 0.857,
+                "support": 3.0
+              },
+              "hateful_or_insulting": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              },
+              "scam_or_fraud": {
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1-score": 0.667,
+                "support": 2.0
+              },
+              "spam": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 0,
+              "of": 3,
+              "rate": 0.0
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              },
+              "scam_or_fraud": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              },
+              "spam": {
+                "count": 0,
+                "of": 7,
                 "rate": 0.0
               }
             }
           },
           "fr": {
-            "rows": 5,
-            "macro_f1": 0.75,
-            "weighted_f1": 1.0,
+            "rows": 6,
+            "macro_f1": 0.7,
+            "weighted_f1": 0.767,
             "per_class": {
               "acceptable": {
                 "precision": 1.0,
@@ -1847,12 +891,12 @@
                 "precision": 0.0,
                 "recall": 0.0,
                 "f1-score": 0.0,
-                "support": 0.0
+                "support": 1.0
               },
               "scam_or_fraud": {
-                "precision": 1.0,
+                "precision": 0.667,
                 "recall": 1.0,
-                "f1-score": 1.0,
+                "f1-score": 0.8,
                 "support": 2.0
               },
               "spam": {
@@ -1872,7 +916,7 @@
               [
                 0,
                 0,
-                0,
+                1,
                 0
               ],
               [
@@ -1900,13 +944,969 @@
                 "rate": 0.0
               },
               "scam_or_fraud": {
+                "count": 1,
+                "of": 4,
+                "rate": 0.25
+              },
+              "spam": {
                 "count": 0,
-                "of": 3,
+                "of": 4,
+                "rate": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "linearsvc": {
+      "cv_train_val": {
+        "rows": 209,
+        "macro_f1": 0.743,
+        "weighted_f1": 0.759,
+        "per_class": {
+          "acceptable": {
+            "precision": 0.628,
+            "recall": 0.803,
+            "f1-score": 0.705,
+            "support": 61.0
+          },
+          "hateful_or_insulting": {
+            "precision": 0.64,
+            "recall": 0.4,
+            "f1-score": 0.492,
+            "support": 40.0
+          },
+          "scam_or_fraud": {
+            "precision": 0.889,
+            "recall": 0.889,
+            "f1-score": 0.889,
+            "support": 54.0
+          },
+          "spam": {
+            "precision": 0.904,
+            "recall": 0.87,
+            "f1-score": 0.887,
+            "support": 54.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            49,
+            9,
+            2,
+            1
+          ],
+          [
+            22,
+            16,
+            1,
+            1
+          ],
+          [
+            3,
+            0,
+            48,
+            3
+          ],
+          [
+            4,
+            0,
+            3,
+            47
+          ]
+        ],
+        "acceptable_false_positive_rate": {
+          "count": 12,
+          "of": 61,
+          "rate": 0.197
+        },
+        "false_positive_rate": {
+          "hateful_or_insulting": {
+            "count": 9,
+            "of": 169,
+            "rate": 0.053
+          },
+          "scam_or_fraud": {
+            "count": 6,
+            "of": 155,
+            "rate": 0.039
+          },
+          "spam": {
+            "count": 5,
+            "of": 155,
+            "rate": 0.032
+          }
+        },
+        "by_script": {
+          "ar": {
+            "rows": 77,
+            "macro_f1": 0.63,
+            "weighted_f1": 0.622,
+            "per_class": {
+              "acceptable": {
+                "precision": 0.464,
+                "recall": 0.565,
+                "f1-score": 0.51,
+                "support": 23.0
+              },
+              "hateful_or_insulting": {
+                "precision": 0.429,
+                "recall": 0.333,
+                "f1-score": 0.375,
+                "support": 18.0
+              },
+              "scam_or_fraud": {
+                "precision": 0.778,
+                "recall": 0.778,
+                "f1-score": 0.778,
+                "support": 18.0
+              },
+              "spam": {
+                "precision": 0.882,
+                "recall": 0.833,
+                "f1-score": 0.857,
+                "support": 18.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                13,
+                8,
+                2,
+                0
+              ],
+              [
+                11,
+                6,
+                1,
+                0
+              ],
+              [
+                2,
+                0,
+                14,
+                2
+              ],
+              [
+                2,
+                0,
+                1,
+                15
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 10,
+              "of": 23,
+              "rate": 0.435
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 8,
+                "of": 59,
+                "rate": 0.136
+              },
+              "scam_or_fraud": {
+                "count": 4,
+                "of": 59,
+                "rate": 0.068
+              },
+              "spam": {
+                "count": 2,
+                "of": 59,
+                "rate": 0.034
+              }
+            }
+          },
+          "arabizi": {
+            "rows": 77,
+            "macro_f1": 0.841,
+            "weighted_f1": 0.839,
+            "per_class": {
+              "acceptable": {
+                "precision": 0.71,
+                "recall": 0.957,
+                "f1-score": 0.815,
+                "support": 23.0
+              },
+              "hateful_or_insulting": {
+                "precision": 0.909,
+                "recall": 0.556,
+                "f1-score": 0.69,
+                "support": 18.0
+              },
+              "scam_or_fraud": {
+                "precision": 1.0,
+                "recall": 0.944,
+                "f1-score": 0.971,
+                "support": 18.0
+              },
+              "spam": {
+                "precision": 0.889,
+                "recall": 0.889,
+                "f1-score": 0.889,
+                "support": 18.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                22,
+                1,
+                0,
+                0
+              ],
+              [
+                7,
+                10,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                17,
+                1
+              ],
+              [
+                2,
+                0,
+                0,
+                16
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 1,
+              "of": 23,
+              "rate": 0.043
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 1,
+                "of": 59,
+                "rate": 0.017
+              },
+              "scam_or_fraud": {
+                "count": 0,
+                "of": 59,
+                "rate": 0.0
+              },
+              "spam": {
+                "count": 2,
+                "of": 59,
+                "rate": 0.034
+              }
+            }
+          },
+          "fr": {
+            "rows": 55,
+            "macro_f1": 0.664,
+            "weighted_f1": 0.825,
+            "per_class": {
+              "acceptable": {
+                "precision": 0.737,
+                "recall": 0.933,
+                "f1-score": 0.824,
+                "support": 15.0
+              },
+              "hateful_or_insulting": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 4.0
+              },
+              "scam_or_fraud": {
+                "precision": 0.895,
+                "recall": 0.944,
+                "f1-score": 0.919,
+                "support": 18.0
+              },
+              "spam": {
+                "precision": 0.941,
+                "recall": 0.889,
+                "f1-score": 0.914,
+                "support": 18.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                14,
+                0,
+                0,
+                1
+              ],
+              [
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                17,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                16
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 1,
+              "of": 15,
+              "rate": 0.067
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 0,
+                "of": 51,
+                "rate": 0.0
+              },
+              "scam_or_fraud": {
+                "count": 2,
+                "of": 37,
+                "rate": 0.054
+              },
+              "spam": {
+                "count": 1,
+                "of": 37,
+                "rate": 0.027
+              }
+            }
+          }
+        }
+      },
+      "val": {
+        "rows": 23,
+        "macro_f1": 0.696,
+        "weighted_f1": 0.714,
+        "per_class": {
+          "acceptable": {
+            "precision": 0.556,
+            "recall": 0.833,
+            "f1-score": 0.667,
+            "support": 6.0
+          },
+          "hateful_or_insulting": {
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1-score": 0.286,
+            "support": 5.0
+          },
+          "scam_or_fraud": {
+            "precision": 1.0,
+            "recall": 0.833,
+            "f1-score": 0.909,
+            "support": 6.0
+          },
+          "spam": {
+            "precision": 0.857,
+            "recall": 1.0,
+            "f1-score": 0.923,
+            "support": 6.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            5,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "acceptable_false_positive_rate": {
+          "count": 1,
+          "of": 6,
+          "rate": 0.167
+        },
+        "false_positive_rate": {
+          "hateful_or_insulting": {
+            "count": 1,
+            "of": 18,
+            "rate": 0.056
+          },
+          "scam_or_fraud": {
+            "count": 0,
+            "of": 17,
+            "rate": 0.0
+          },
+          "spam": {
+            "count": 1,
+            "of": 17,
+            "rate": 0.059
+          }
+        },
+        "by_script": {
+          "ar": {
+            "rows": 8,
+            "macro_f1": 0.667,
+            "weighted_f1": 0.667,
+            "per_class": {
+              "acceptable": {
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1-score": 0.667,
+                "support": 2.0
+              },
+              "hateful_or_insulting": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 2.0
+              },
+              "scam_or_fraud": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              },
+              "spam": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 0,
+              "of": 2,
+              "rate": 0.0
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 0,
+                "of": 6,
+                "rate": 0.0
+              },
+              "scam_or_fraud": {
+                "count": 0,
+                "of": 6,
                 "rate": 0.0
               },
               "spam": {
                 "count": 0,
-                "of": 3,
+                "of": 6,
+                "rate": 0.0
+              }
+            }
+          },
+          "arabizi": {
+            "rows": 9,
+            "macro_f1": 0.792,
+            "weighted_f1": 0.778,
+            "per_class": {
+              "acceptable": {
+                "precision": 0.667,
+                "recall": 0.667,
+                "f1-score": 0.667,
+                "support": 3.0
+              },
+              "hateful_or_insulting": {
+                "precision": 0.5,
+                "recall": 0.5,
+                "f1-score": 0.5,
+                "support": 2.0
+              },
+              "scam_or_fraud": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              },
+              "spam": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                2,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 1,
+              "of": 3,
+              "rate": 0.333
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 1,
+                "of": 7,
+                "rate": 0.143
+              },
+              "scam_or_fraud": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              },
+              "spam": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              }
+            }
+          },
+          "fr": {
+            "rows": 6,
+            "macro_f1": 0.533,
+            "weighted_f1": 0.6,
+            "per_class": {
+              "acceptable": {
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1-score": 0.667,
+                "support": 1.0
+              },
+              "hateful_or_insulting": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 1.0
+              },
+              "scam_or_fraud": {
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1-score": 0.667,
+                "support": 2.0
+              },
+              "spam": {
+                "precision": 0.667,
+                "recall": 1.0,
+                "f1-score": 0.8,
+                "support": 2.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 0,
+              "of": 1,
+              "rate": 0.0
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 0,
+                "of": 5,
+                "rate": 0.0
+              },
+              "scam_or_fraud": {
+                "count": 0,
+                "of": 4,
+                "rate": 0.0
+              },
+              "spam": {
+                "count": 1,
+                "of": 4,
+                "rate": 0.25
+              }
+            }
+          }
+        }
+      },
+      "test": {
+        "rows": 24,
+        "macro_f1": 0.914,
+        "weighted_f1": 0.916,
+        "per_class": {
+          "acceptable": {
+            "precision": 0.875,
+            "recall": 1.0,
+            "f1-score": 0.933,
+            "support": 7.0
+          },
+          "hateful_or_insulting": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1-score": 0.889,
+            "support": 5.0
+          },
+          "scam_or_fraud": {
+            "precision": 0.833,
+            "recall": 0.833,
+            "f1-score": 0.833,
+            "support": 6.0
+          },
+          "spam": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "acceptable_false_positive_rate": {
+          "count": 0,
+          "of": 7,
+          "rate": 0.0
+        },
+        "false_positive_rate": {
+          "hateful_or_insulting": {
+            "count": 0,
+            "of": 19,
+            "rate": 0.0
+          },
+          "scam_or_fraud": {
+            "count": 1,
+            "of": 18,
+            "rate": 0.056
+          },
+          "spam": {
+            "count": 0,
+            "of": 18,
+            "rate": 0.0
+          }
+        },
+        "by_script": {
+          "ar": {
+            "rows": 9,
+            "macro_f1": 1.0,
+            "weighted_f1": 1.0,
+            "per_class": {
+              "acceptable": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 3.0
+              },
+              "hateful_or_insulting": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              },
+              "scam_or_fraud": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              },
+              "spam": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 0,
+              "of": 3,
+              "rate": 0.0
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              },
+              "scam_or_fraud": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              },
+              "spam": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              }
+            }
+          },
+          "arabizi": {
+            "rows": 9,
+            "macro_f1": 0.881,
+            "weighted_f1": 0.878,
+            "per_class": {
+              "acceptable": {
+                "precision": 0.75,
+                "recall": 1.0,
+                "f1-score": 0.857,
+                "support": 3.0
+              },
+              "hateful_or_insulting": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              },
+              "scam_or_fraud": {
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1-score": 0.667,
+                "support": 2.0
+              },
+              "spam": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 0,
+              "of": 3,
+              "rate": 0.0
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              },
+              "scam_or_fraud": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              },
+              "spam": {
+                "count": 0,
+                "of": 7,
+                "rate": 0.0
+              }
+            }
+          },
+          "fr": {
+            "rows": 6,
+            "macro_f1": 0.7,
+            "weighted_f1": 0.767,
+            "per_class": {
+              "acceptable": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 1.0
+              },
+              "hateful_or_insulting": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 1.0
+              },
+              "scam_or_fraud": {
+                "precision": 0.667,
+                "recall": 1.0,
+                "f1-score": 0.8,
+                "support": 2.0
+              },
+              "spam": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2.0
+              }
+            },
+            "confusion_matrix": [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ],
+            "acceptable_false_positive_rate": {
+              "count": 0,
+              "of": 1,
+              "rate": 0.0
+            },
+            "false_positive_rate": {
+              "hateful_or_insulting": {
+                "count": 0,
+                "of": 5,
+                "rate": 0.0
+              },
+              "scam_or_fraud": {
+                "count": 1,
+                "of": 4,
+                "rate": 0.25
+              },
+              "spam": {
+                "count": 0,
+                "of": 4,
                 "rate": 0.0
               }
             }
@@ -1917,58 +1917,76 @@
   },
   "errors": [
     {
-      "split": "test",
-      "id": "BM-0257",
+      "split": "val",
+      "id": "BM-0247",
       "script": "arabizi",
       "true": "acceptable",
       "predicted": "hateful_or_insulting",
-      "score": 0.72,
-      "text": "[NAME] [NAME] 3almou el mas2oulia"
+      "score": 0.54,
+      "text": "ya rabi orzo9ni b wald al halal"
     },
     {
       "split": "val",
-      "id": "BM-0237",
+      "id": "BM-0238",
       "script": "ar",
       "true": "hateful_or_insulting",
       "predicted": "acceptable",
-      "score": 0.45,
-      "text": "الجاهلة الماسونية مي مي ربي سبحانو ينتقم امثالك اعداء الاسلام"
+      "score": 0.5,
+      "text": "الحمار يحرب ربي ورسول"
     },
     {
-      "split": "val",
-      "id": "BM-0004",
-      "script": "fr",
-      "true": "acceptable",
-      "predicted": "scam_or_fraud",
-      "score": 0.4,
-      "text": "Marché local actif ce samedi, fruits frais disponibles."
-    },
-    {
-      "split": "val",
-      "id": "BM-0023",
+      "split": "test",
+      "id": "BM-0020",
       "script": "fr",
       "true": "hateful_or_insulting",
       "predicted": "scam_or_fraud",
-      "score": 0.4,
-      "text": "Insulte directe contre le gerant du commerce."
+      "score": 0.48,
+      "text": "Arretez de poster vos betises, bande de connards."
+    },
+    {
+      "split": "test",
+      "id": "BM-0305",
+      "script": "arabizi",
+      "true": "scam_or_fraud",
+      "predicted": "acceptable",
+      "score": 0.41,
+      "text": "Portable jdid b 120dt, khalles el kol 9bal ma tchoufou."
     },
     {
       "split": "val",
-      "id": "BM-0243",
+      "id": "BM-0235",
       "script": "ar",
       "true": "hateful_or_insulting",
       "predicted": "acceptable",
       "score": 0.4,
-      "text": "نقبل المغربي تونس سود الأفارقة فغير مرحب تونس جراثيم فتاكة"
+      "text": "امراة ممسوخة مشي متربية"
     },
     {
       "split": "val",
-      "id": "BM-0077",
-      "script": "ar",
-      "true": "acceptable",
-      "predicted": "scam_or_fraud",
-      "score": 0.32,
-      "text": "إعلان محلي حول انقطاع مؤقت للماء في الحي."
+      "id": "BM-0021",
+      "script": "fr",
+      "true": "hateful_or_insulting",
+      "predicted": "spam",
+      "score": 0.38,
+      "text": "Message insultant envers les habitants de cette region."
+    },
+    {
+      "split": "val",
+      "id": "BM-0272",
+      "script": "arabizi",
+      "true": "hateful_or_insulting",
+      "predicted": "acceptable",
+      "score": 0.37,
+      "text": "inti howa jahill y mt5lif"
+    },
+    {
+      "split": "val",
+      "id": "BM-0285",
+      "script": "fr",
+      "true": "scam_or_fraud",
+      "predicted": "acceptable",
+      "score": 0.36,
+      "text": "Je suis à l'étranger, payez l'acompte et je vous envoie les clés."
     }
   ]
 }
