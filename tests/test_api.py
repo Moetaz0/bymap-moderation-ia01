@@ -14,6 +14,7 @@ def client():
     assert MODEL.exists(), "Run python eval/train_baseline.py first"
     with pytest.MonkeyPatch.context() as mp:
         mp.setenv("MODEL_PATH", str(MODEL))
+        mp.setenv("IMAGE_DIR", str(ROOT / "data" / "images" / "originals"))
         with TestClient(app) as c:
             yield c
 
@@ -38,10 +39,16 @@ def test_empty_text_is_422(client, payload):
     assert client.post("/moderate/text", json=payload).status_code == 422
 
 
-def test_image_is_501(client):
-    response = client.post("/moderate/image")
-    assert response.status_code == 501
-    assert response.json()["ocr_enabled"] is False
+def test_known_image_is_reused(client):
+    path = ROOT / "data" / "images" / "originals" / "img01.png"
+    body = client.post("/moderate/image", files={"file": path.read_bytes()}).json()
+    assert body["reused"] is True and body["distance"] == 0
+    assert body["needs_review"] is True
+
+
+def test_bad_image_is_422(client):
+    response = client.post("/moderate/image", files={"file": b"not an image"})
+    assert response.status_code == 422
 
 
 @pytest.mark.parametrize("content", [None, b"not a model"])
