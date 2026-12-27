@@ -1,139 +1,128 @@
-# ByMap IA-01: Multilingual Moderation Service — Project Report
+# ByMap IA-01: multilingual moderation service
 
-**Author:** Mohamed  
-**Project:** PFE Test IA-01 (`bymap-moderation-ia01`)  
-**Seed:** `42`  
-**Labels:** `acceptable`, `hateful_or_insulting`, `scam_or_fraud`, `spam`  
-**Scripts covered:** Arabic-script Derja (`ar`), Arabizi (`arabizi`), French (`fr`)
+## 1. Goal
 
----
+ByMap posts mix French, Arabic, Derja (Arabic script or Arabizi) and English. This service classifies a short text as `acceptable`, `hateful_or_insulting`, `scam_or_fraud` or `spam`, and sends uncertain cases to a human. Two mistakes matter most: letting a scam through, and blocking a legitimate Derja message.
 
-## 1. Executive Summary
+## 2. Data
 
-This project delivers a reproducible, lightweight content moderation service for ByMap covering Tunisian multilingual text (French, Arabic-script Derja, and Arabizi) alongside perceptual-hash-based reused-image detection.
+### Sources
 
-The system uses a **three-step cascade** designed to balance automation with safety:
-1. **Deterministic Rules:** High-precision heuristics flagging requests for money or verification codes combined with a phone number or link as `scam_or_fraud`.
-2. **ML Classifier:** A TF-IDF (word + character n-grams) + Logistic Regression pipeline. Character n-grams are specifically chosen to handle the high spelling variance of Tunisian Arabizi while training in seconds on a small dataset.
-3. **Human Review Routing:** Any prediction with model confidence below **0.5** is escalated to a human moderator.
+| Source | Rows | Content |
+|---|---|---|
+| Initial synthetic set (`synthetic_bymap`) | 60 | All four classes |
+| Synthetic, AI-written (`synthetic`) | 110 | Scam, spam and normal messages |
+| TUNIZI | 33 | Arabizi and some French comments, relabelled |
+| T-HSAB | 30 | Arabic-script comments |
 
-On 5-fold cross-validation (`train + val`, 209 rows), the cascade achieves a **macro F1 of 0.756**, **93.7% accuracy on auto-decided items**, and reduces `acceptable` false positives from **9/61** (raw model best-guess) down to **2/61** (auto-decided).
+TUNIZI is a Tunisian Arabizi sentiment dataset (Fourati, Messaoudi and Haddad, 2020), so its positive/negative labels were replaced with the four classes. T-HSAB (Mulki et al., 2019) labels comments as normal, abusive or hate; the last two became `hateful_or_insulting`.
 
----
+**Licences.** Neither official repository showed a licence file or licence terms in its README when checked (27 December 2026), so their texts are not redistributed. The repository holds `data/own.csv` (synthetic rows) and `data/public_rows.csv` (labels, text hashes and masking positions). `eval/build_dataset.py build` downloads the sources and recreates `data/dataset.csv`.
 
-## 2. Dataset & Validation Strategy
+### Composition
 
-* **Sources:** Merged curated records from **T-HSAB**, **TUNIZI**, and synthetic moderation messages documented in `docs/annotation_guide.md`.
-* **Anonymization:** Personal identifiers are replaced with placeholders (`[NAME]`, `[PHONE]`, `[URL]`).
-* **Split Strategy:** Reproducible, stratified **80 / 10 / 10** split (`seed=42`) with text normalization and deduplication applied *before* splitting to prevent data leakage.
-  * `cv_train_val`: 209 rows (`ar`: 77, `arabizi`: 77, `fr`: 55)
-  * `val`: 23 rows (`ar`: 8, `arabizi`: 9, `fr`: 6)
-  * `test`: 24 rows (`ar`: 9, `arabizi`: 9, `fr`: 6)
-* **Note on Test Size:** Because the held-out test set contains only **24 rows**, each single misclassification shifts metrics noticeably. Test scores are reported as directional alongside `val` and `cv_train_val` cross-validation.
+| Class | ar | arabizi | fr | Total |
+|---|---|---|---|---|
+| acceptable | 26 | 26 | 16 | 68 |
+| hateful_or_insulting | 20 | 20 | 5 | 45 |
+| scam_or_fraud | 20 | 20 | 20 | 60 |
+| spam | 20 | 20 | 20 | 60 |
+| Total | 86 | 86 | 61 | 233 |
 
----
+### Preparation
 
-## 3. Text Baseline Results (No Rules / No Human Review)
+The first version had 216 rows but only 60 different messages, repeated with a reference number. The copies were removed, because they would have appeared in both training and test.
 
-Both **Logistic Regression** and **LinearSVC** were evaluated on identical TF-IDF features (`word` + `char` n-grams). Logistic Regression was selected for the service because it produces native probability scores for the human-review threshold.
+Phone numbers and links are written `[PHONE]` and `[URL]`, and detected names `[NAME]`. The API applies the same replacement to phone numbers and links, but does not detect names. `eval/check_dataset.py` checks duplicates, labels, leftover numbers and links, and mixed alphabets. It cannot check whether a label is correct.
 
-### 3.1 Summary Comparison
+The labelling rules are in `docs/annotation_guide.md`. No inter-annotator agreement was measured.
 
-| Model | Set | Rows | Macro F1 | Weighted F1 | Acceptable FP |
-|---|---|---:|---:|---:|---:|
-| **logreg** | `cv_train_val` | 209 | **0.751** | **0.767** | 9/61 (14.8%) |
-| logreg | `val` | 23 | 0.696 | 0.714 | 1/6 (16.7%) |
-| logreg | `test` | 24 | 0.914 | 0.916 | 0/7 (0.0%) |
-| linearsvc | `cv_train_val` | 209 | 0.743 | 0.759 | 12/61 (19.7%) |
-| linearsvc | `val` | 23 | 0.696 | 0.714 | 1/6 (16.7%) |
-| linearsvc | `test` | 24 | 0.914 | 0.916 | 0/7 (0.0%) |
+### Splits
 
-### 3.2 Per-Class Performance (`logreg`, `cv_train_val`)
+The split is about 80/10/10 (186 train, 23 validation, 24 test), with seed 42. Translations of the same synthetic message stay in the same split. Because validation and test are small, the main results use 5-fold cross-validation on the 209 train and validation rows.
 
-| Class | Precision | Recall | F1 | Support |
-|---|---:|---:|---:|---:|
-| `acceptable` | 0.642 | 0.852 | 0.732 | 61 |
-| `hateful_or_insulting` | 0.696 | 0.400 | 0.508 | 40 |
-| `scam_or_fraud` | 0.887 | 0.870 | 0.879 | 54 |
-| `spam` | 0.904 | 0.870 | 0.887 | 54 |
+## 3. Decision cascade
 
-### 3.3 By-Script Breakdown (`logreg`, `cv_train_val`)
+1. **Rules.** A request for money or a code, together with a phone number or link, is classed as a scam. Requiring both avoids flagging a shop that only gives its number.
+2. **Model.** TF-IDF on word and character n-grams, with logistic regression. Character n-grams tolerate the varied spelling of Arabizi, training takes seconds, and the model gives a probability per class. LinearSVC scored similarly (macro F1 0.757 against 0.745) and gives no probabilities directly.
+3. **Human review.** Below a confidence of 0.5 the message is flagged `needs_review`. This favours caution over automation; the value was not optimised.
 
-| Script | Rows | Macro F1 | Weighted F1 | Acceptable FP |
-|---|---:|---:|---:|---:|
-| `ar` | 77 | 0.636 | 0.631 | 8/23 (34.8%) |
-| `arabizi` | 77 | 0.841 | 0.839 | 1/23 (4.3%) |
-| `fr` | 55 | 0.679 | 0.843 | 0/15 (0.0%) |
+No LLM is used. The API is `POST /moderate/text`, returning the label, score, deciding step, reason and review flag.
 
-> **Key observation:** `scam_or_fraud` and `spam` are already strongly separated across scripts. The weakest area is `hateful_or_insulting` recall (especially in French, which only has 4 rows in `cv_train_val`, and in Arabic-script Derja).
+## 4. Results
 
----
+### Cross-validation, full cascade
 
-## 4. Full Cascade Evaluation (Rules + Model + Human Review)
+| | All | ar | arabizi | fr |
+|---|---|---|---|---|
+| Rows | 209 | 77 | 77 | 55 |
+| Macro F1 (best guess) | 0.749 | 0.613 | 0.848 | 0.678 |
+| Sent to review | 50% | 58% | 44% | 47% |
+| Accuracy without review | 93% | 88% | 93% | 100% |
+| Normal flagged (best guess) | 14/61 | 9/23 | 4/23 | 1/15 |
+| Normal flagged without review | 3/61 | 1/23 | 2/23 | 0/15 |
 
-With review threshold `0.5`:
+Rules decided 26 messages, the model 78, and 105 went to review.
 
-### 4.1 Cross-Validation (`209` rows)
-* **Decision routing:** `human_review`: 98 (46.9%), `model`: 85 (40.7%), `rules`: 26 (12.4%)
+### Confusion matrix (cross-validation, rows are true labels)
 
-| Script | Rows | Macro F1 | Review Rate | Auto Accuracy | FP (Best Guess) | FP (Auto Only) |
-|---|---:|---:|---:|---:|---:|---:|
-| **all** | 209 | **0.756** | 46.9% | **0.937** | 9/61 | **2/61** |
-| `ar` | 77 | 0.650 | 55.8% | 0.882 | 8/23 | 1/23 |
-| `arabizi` | 77 | 0.841 | 40.3% | 0.935 | 1/23 | 1/23 |
-| `fr` | 55 | 0.679 | 43.6% | 1.000 | 0/15 | 0/15 |
+| true / predicted | acceptable | hateful | scam | spam |
+|---|---|---|---|---|
+| acceptable | 47 | 11 | 3 | 0 |
+| hateful | 21 | 18 | 1 | 0 |
+| scam | 2 | 0 | 49 | 3 |
+| spam | 5 | 0 | 3 | 46 |
 
-### 4.2 Test Set (`24` rows, directional)
-* **Decision routing:** `model`: 14 (58.3%), `human_review`: 10 (41.7%)
+### Test set
 
-| Script | Rows | Macro F1 | Review Rate | Auto Accuracy | FP (Best Guess) | FP (Auto Only) |
-|---|---:|---:|---:|---:|---:|---:|
-| **all** | 24 | **0.914** | 41.7% | **1.000** | 0/7 | **0/7** |
-| `ar` | 9 | 1.000 | 66.7% | 1.000 | 0/3 | 0/3 |
-| `arabizi` | 9 | 0.881 | 22.2% | 1.000 | 0/3 | 0/3 |
-| `fr` | 6 | 0.700 | 33.3% | 1.000 | 0/1 | 0/1 |
+On 24 rows, macro F1 is 0.914 (ar 1.0, arabizi 0.881, fr 0.700), with no normal message flagged and 46% sent to review. No rule fired. This set is too small to support conclusions.
 
----
+## 5. Ten errors
 
-## 5. Error Analysis
+The explanations are hypotheses, not tested causes.
 
-Inspecting cross-validation and validation errors revealed four clear patterns:
+| ID | True → predicted (score) | Likely cause | Possible fix |
+|---|---|---|---|
+| BM-0226 | acceptable → hateful (0.73) | Informal Derja praise resembles the style of the T-HSAB comments | More friendly, informal Arabic messages |
+| BM-0113 | scam → spam (0.71) | The row describes a phishing link instead of being one | Rewrite it as a real message |
+| BM-0324 | scam → spam (0.66) | Account threat with a link; spam examples also carry links | Add a rule or examples for account threats |
+| BM-0309 | scam → spam (0.62) | Same message in Arabizi | Same fix |
+| BM-0238 | hateful → acceptable (0.52) | Religious insult with little similar training data | Add varied examples |
+| BM-0256 | acceptable → hateful (0.51) | Short condolence with few familiar words | Add condolences and blessings |
+| BM-0254 | acceptable → hateful (0.50) | Praise written with spellings rare in training | More positive Arabizi messages |
+| BM-0093 | hateful → acceptable (0.49, review) | Describes an insult without containing one | Rewrite the row |
+| BM-0253 | acceptable → hateful (0.49, review) | Elongated words are unseen features | Shorten repeated letters before training |
+| BM-0237 | hateful → acceptable (0.48, review) | Religious wording also common in normal messages | Add varied hostile and neutral religious messages |
 
-1. **Positive/religious slang misread as insults (`ar`, `arabizi`):**
-   * `BM-0247` (`arabizi`, true `acceptable`, pred `hateful_or_insulting`): *"ya rabi orzo9ni b wald al halal"*
-   * `BM-0226` (`ar`, true `acceptable`, pred `hateful_or_insulting`): *"[NAME] يعجبني يااااااسر مضخم بصراحة"*
-2. **Low recall on unseen insults (`ar`, `arabizi`, `fr`):**
-   * Short or dialectal insults with rare tokens default to `acceptable` (e.g., `BM-0238`, `BM-0235`, `BM-0272`, `BM-0273`).
-   * French insults suffer from tiny support (`4` rows in CV), causing `BM-0020` and `BM-0021` to be confused with `scam_or_fraud` / `spam`.
-3. **Scam vs. Spam boundary overlap on `[URL]` links:**
-   * Phishing messages containing `[URL]` (e.g., `BM-0113`, `BM-0324`, `BM-0309`) are sometimes predicted as `spam` instead of `scam_or_fraud`.
-4. **Subtle advance-fee scams without explicit link/phone triggers:**
-   * `BM-0305` (*"Portable jdid b 120dt, khalles el kol 9bal ma tchoufou."*) and `BM-0285` (*"Je suis à l'étranger, payez l'acompte et je vous envoie les clés."*) were missed when no URL or phone placeholder appeared.
+Human review caught the last three. The first seven would have been decided automatically.
 
----
+## 6. Reused images
 
-## 6. Reused-Image Detection (Perceptual Hashing)
+Option (b) was chosen. Each image gets a 64-bit perceptual hash, compared with the reference images. A match is a difference of 12 bits or fewer, and always goes to human review.
 
-Evaluated on **11 original reference images** and **55 modified copies** (5 transformations × 11 images). Every hash match is routed to human review.
+The test used 11 originals (10 generated posters and 1 photo), each changed in 5 ways.
 
-At the selected Hamming distance threshold of **12 / 64 bits**:
-* **Copies found:** **44 / 55 (80%)**
-* **False matches between different images:** **2 / 55 (3.6%)** (`img02.png` / `img10.png` = 2 bits; `img01.png` / `img09.png` = 6 bits)
+| Change | Copies found |
+|---|---|
+| JPEG quality 30 | 11/11 |
+| Resize 50% | 11/11 |
+| Brightness +20% | 11/11 |
+| Crop 3% per side | 11/11 |
+| Crop 10% per side | 0/11 |
 
-| Transformation | Found at Threshold 12 | Distances |
-|---|---:|---|
-| JPEG quality 30 | 11/11 | `[0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2]` |
-| Resize 50% | 11/11 | `[0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2]` |
-| Brighter 20% | 11/11 | `[0, 0, 2, 2, 2, 2, 2, 2, 4, 4, 12]` |
-| Crop 3% per side | 11/11 | `[2, 2, 4, 4, 6, 6, 6, 8, 8, 8, 12]` |
-| Crop 10% per side | 0/11 | `[18, 18, 18, 20, 20, 22, 22, 22, 22, 24, 26]` |
+Overall, 44 of 55 copies were found and 2 of 55 pairs of different images matched. Both false matches were posters built on the same template with different text (distances 2 and 6). The closest unrelated pair differed by 18. A threshold of 16 finds one more copy with no new false match, but leaves only a small margin. The threshold was chosen and measured on the same images, so these figures are optimistic.
 
----
+## 7. Limits and next steps
 
-## 7. Known Limitations & Next Steps
+- **Weak insult detection.** Cross-validation classed 21 of 40 hateful messages as acceptable.
+- **Heavy review load.** Almost half of the messages need a person.
+- **Small data.** Scores per script rest on few rows, especially for French insults. English is barely covered.
+- **Source bias.** Scam and spam are entirely synthetic, so their scores are probably higher than in real use.
+- **Rules.** They were written after seeing the data, miss other spellings, and would flag an honest request to send a CV to a link.
+- **Images.** Heavy crops are missed, and text inside new images is not read.
 
-* **Small dataset:** Per-script and per-class metrics have high variance, especially for French `hateful_or_insulting`.
-* **Synthetic data share:** A portion of the dataset is synthetic, and heuristic rules were written after inspecting the data, so rule performance should be treated as optimistic.
-* **High review rate:** 46.9% of CV texts go to human review to protect precision (reducing `acceptable` FP from 9/61 to 2/61).
-* **Heavy crops & template reuse:** pHash misses 10%-per-side crops and can collide on distinct posters sharing the same background template.
-* **Future work:** Expand real T-HSAB/TUNIZI/French annotations, fine-tune a multilingual/Arabic-friendly transformer encoder against the same `seed=42` splits, and add OCR extraction before text moderation.
+Next: collect real anonymised examples with a second annotator, try multilingual embeddings or an Arabic model, choose the review threshold from the cost of each error, and add OCR.
+
+## 8. Use of AI
+
+Claude was used for planning, code, synthetic data, row selection and drafting this report. Details are in `report/use_of_ai.md`.

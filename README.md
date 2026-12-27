@@ -8,7 +8,7 @@ Labels: `acceptable`, `hateful_or_insulting`, `scam_or_fraud`, `spam`.
 ```bash
 python -m venv .venv
 .venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
-pip install fastapi uvicorn pandas scikit-learn joblib imagehash pillow python-multipart pytest httpx
+pip install -e ".[dev]"
 ```
 
 ## Reproduce the results
@@ -16,6 +16,7 @@ pip install fastapi uvicorn pandas scikit-learn joblib imagehash pillow python-m
 Run from the project root. The seed is 42.
 
 ```bash
+python eval/build_dataset.py build   # downloads T-HSAB and TUNIZI
 python eval/check_dataset.py     # dataset checks and counts
 python eval/make_splits.py       # train/val/test
 python eval/train_baseline.py    # model and baseline report
@@ -37,7 +38,7 @@ curl -X POST http://127.0.0.1:8000/moderate/text -H "Content-Type: application/j
 curl -X POST http://127.0.0.1:8000/moderate/image -F "file=@data/images/originals/img01.png"
 ```
 
-With Docker:
+With Docker (after `build_dataset.py build` and `make_splits.py`):
 
 ```bash
 docker build -t bymap-moderation .
@@ -61,11 +62,10 @@ See `report/evaluation.md`, `report/image_evaluation.md` and `report/REPORT.md`.
 
 - Small dataset, so scores are unstable, especially per script.
 - Many messages are synthetic.
-- Almost half of the texts go to human review.
+- About half of the texts go to human review.
 - Heavily cropped images are missed, and posters sharing a template can match.
 
 ## Data
 
-Sources are listed in the `source` column of `data/dataset.csv`:
-T-HSAB, TUNIZI and synthetic messages. See `docs/annotation_guide.md`.
-
+Synthetic rows are in `data/own.csv`. T-HSAB and TUNIZI texts are not redistributed: the build step downloads them from their authors' repositories and recreates `data/dataset.csv`. See `docs/annotation_guide.md`.
+Image sources are in `data/images/SOURCES.md`.

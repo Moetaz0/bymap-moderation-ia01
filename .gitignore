@@ -1,30 +1,27 @@
-# Byte-compiled / optimized / DLL files
+# Secrets
+.env
+
+# Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.egg-info/
-dist/
-build/
-
-# Virtual environments & tooling
 .venv/
-venv/
-ENV/
+*.egg-info/
+build/
+dist/
 .pytest_cache/
-.ruff_cache/
-.mypy_cache/
 
-# Environment variables & secrets
-.env
-.env.*
-!.env.example
+# Rebuilt by eval/train_baseline.py
+artifacts/*.joblib
 
-# Trained model artifacts (keep directory structure)
-artifacts/*
-!artifacts/.gitkeep
-
-# OS & editor files
+# Editor and system files
+.vscode/
 .DS_Store
 Thumbs.db
-.vscode/
-.idea/
+
+# Contain public-dataset texts: rebuilt locally
+data/dataset.csv
+data/dataset_split.csv
+data/splits/
+report/evaluation.md
+report/baseline_report.md
+report/baseline_metrics.json
