@@ -2,39 +2,39 @@
   "cross-validation": {
     "all": {
       "rows": 209,
-      "macro_f1": 0.756,
-      "review_rate": 0.469,
-      "auto_accuracy": 0.937,
-      "false_positives_guess": "9/61",
-      "false_positives_auto": "2/61"
+      "macro_f1": 0.749,
+      "review_rate": 0.502,
+      "auto_accuracy": 0.933,
+      "false_positives_guess": "14/61",
+      "false_positives_auto": "3/61"
     },
     "ar": {
       "rows": 77,
-      "macro_f1": 0.65,
-      "review_rate": 0.558,
-      "auto_accuracy": 0.882,
-      "false_positives_guess": "8/23",
+      "macro_f1": 0.613,
+      "review_rate": 0.584,
+      "auto_accuracy": 0.875,
+      "false_positives_guess": "9/23",
       "false_positives_auto": "1/23"
     },
     "arabizi": {
       "rows": 77,
-      "macro_f1": 0.841,
-      "review_rate": 0.403,
-      "auto_accuracy": 0.935,
-      "false_positives_guess": "1/23",
-      "false_positives_auto": "1/23"
+      "macro_f1": 0.848,
+      "review_rate": 0.442,
+      "auto_accuracy": 0.93,
+      "false_positives_guess": "4/23",
+      "false_positives_auto": "2/23"
     },
     "fr": {
       "rows": 55,
-      "macro_f1": 0.679,
-      "review_rate": 0.436,
+      "macro_f1": 0.678,
+      "review_rate": 0.473,
       "auto_accuracy": 1.0,
-      "false_positives_guess": "0/15",
+      "false_positives_guess": "1/15",
       "false_positives_auto": "0/15"
     },
     "steps": {
-      "human_review": 98,
-      "model": 85,
+      "human_review": 105,
+      "model": 78,
       "rules": 26
     }
   },
@@ -42,7 +42,7 @@
     "all": {
       "rows": 24,
       "macro_f1": 0.914,
-      "review_rate": 0.417,
+      "review_rate": 0.458,
       "auto_accuracy": 1.0,
       "false_positives_guess": "0/7",
       "false_positives_auto": "0/7"
@@ -58,7 +58,7 @@
     "arabizi": {
       "rows": 9,
       "macro_f1": 0.881,
-      "review_rate": 0.222,
+      "review_rate": 0.333,
       "auto_accuracy": 1.0,
       "false_positives_guess": "0/3",
       "false_positives_auto": "0/3"
@@ -72,8 +72,8 @@
       "false_positives_auto": "0/1"
     },
     "steps": {
-      "model": 14,
-      "human_review": 10
+      "model": 13,
+      "human_review": 11
     }
   }
 }

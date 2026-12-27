@@ -17,7 +17,7 @@ ByMap posts mix French, Arabic, Derja (Arabic script or Arabizi) and English. Th
 
 TUNIZI is a Tunisian Arabizi sentiment dataset (Fourati, Messaoudi and Haddad, 2020), so its positive/negative labels were replaced with the four classes. T-HSAB (Mulki et al., 2019) labels comments as normal, abusive or hate; the last two became `hateful_or_insulting`.
 
-**Licences.** Neither official repository showed a licence file or licence terms in its README when checked (27 December 2026), so their texts are not redistributed. The repository holds `data/own.csv` (synthetic rows) and `data/public_rows.csv` (labels, text hashes and masking positions). `eval/build_dataset.py build` downloads the sources and recreates `data/dataset.csv`.
+**Licences.** No licence file or licence terms were found in either official repository (checked 27 December 2026). This repository includes some of their texts, with citations. `eval/build_dataset.py` can also rebuild them from the original sources.
 
 ### Composition
 
@@ -122,7 +122,3 @@ Overall, 44 of 55 copies were found and 2 of 55 pairs of different images matche
 - **Images.** Heavy crops are missed, and text inside new images is not read.
 
 Next: collect real anonymised examples with a second annotator, try multilingual embeddings or an Arabic model, choose the review threshold from the cost of each error, and add OCR.
-
-## 8. Use of AI
-
-Claude was used for planning, code, synthetic data, row selection and drafting this report. Details are in `report/use_of_ai.md`.

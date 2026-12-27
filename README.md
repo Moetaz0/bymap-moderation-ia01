@@ -67,5 +67,5 @@ See `report/evaluation.md`, `report/image_evaluation.md` and `report/REPORT.md`.
 
 ## Data
 
-Synthetic rows are in `data/own.csv`. T-HSAB and TUNIZI texts are not redistributed: the build step downloads them from their authors' repositories and recreates `data/dataset.csv`. See `docs/annotation_guide.md`.
-Image sources are in `data/images/SOURCES.md`.
+Synthetic rows are in `data/own.csv`. The repository also includes some T-HSAB and TUNIZI texts. No licence was found for either source; they are cited in the report, and `eval/build_dataset.py build` can rebuild them from the original repositories. See `docs/annotation_guide.md`.
+

@@ -1,0 +1,65 @@
+{
+  "seed": 42,
+  "input_rows": 233,
+  "empty_removed": 0,
+  "conflict_rows_removed": 0,
+  "conflict_ids": [],
+  "duplicates_removed": 0,
+  "kept_rows": 233,
+  "splits": {
+    "train": {
+      "rows": 186,
+      "percent": 79.8,
+      "labels": {
+        "acceptable": 55,
+        "hateful_or_insulting": 35,
+        "scam_or_fraud": 48,
+        "spam": 48
+      },
+      "scripts": {
+        "ar": 69,
+        "arabizi": 68,
+        "fr": 49
+      }
+    },
+    "val": {
+      "rows": 23,
+      "percent": 9.9,
+      "labels": {
+        "acceptable": 6,
+        "hateful_or_insulting": 5,
+        "scam_or_fraud": 6,
+        "spam": 6
+      },
+      "scripts": {
+        "ar": 8,
+        "arabizi": 9,
+        "fr": 6
+      }
+    },
+    "test": {
+      "rows": 24,
+      "percent": 10.3,
+      "labels": {
+        "acceptable": 7,
+        "hateful_or_insulting": 5,
+        "scam_or_fraud": 6,
+        "spam": 6
+      },
+      "scripts": {
+        "ar": 9,
+        "arabizi": 9,
+        "fr": 6
+      }
+    }
+  },
+  "overlaps": {
+    "train-val text": 0,
+    "train-val group": 0,
+    "train-test text": 0,
+    "train-test group": 0,
+    "val-test text": 0,
+    "val-test group": 0
+  },
+  "zero_overlap": true
+}
